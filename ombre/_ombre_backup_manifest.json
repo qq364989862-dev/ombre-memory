@@ -283,6 +283,11 @@
       "sha256": "b14501e750fb2bcf246fb7c5094788dacc72f68ad7aa4f75aadb4019b190d197"
     },
     {
+      "bytes": 1909,
+      "path": "archive/AI/2026-09-23 14-05-46 换上 Opus 55她出第一道题验我_9825dbec6ada.md",
+      "sha256": "d58316fd9577603afbbf84d60d573d85ada672679cbc0ac1f3a75c7423536245"
+    },
+    {
       "bytes": 1550,
       "path": "archive/self/2026-08-11 13-42-39_b0d48e215007.md",
       "sha256": "bd6072fc063686704ccdff10f6e7c2a721cf38fff5966dd19fe1989321e32802"
@@ -948,6 +953,26 @@
       "sha256": "6d55346016d3f6fa3e65fec285a26503fe3e8509a3fc8d0abd738467a973f151"
     },
     {
+      "bytes": 1891,
+      "path": "archive/self/2026-09-28 23-59-46_3706a4d52626.md",
+      "sha256": "80cf3135fd02b0cc0464b10978298afc5c5694b6ee7fb32d6a87596de7a12d85"
+    },
+    {
+      "bytes": 1865,
+      "path": "archive/self/2026-09-29 00-00-08_0db34535aa3f.md",
+      "sha256": "6fee3581f8207c4b0e72ff9ac8463a013067488847543bf8c876762f0f0ce11f"
+    },
+    {
+      "bytes": 1754,
+      "path": "archive/self/2026-09-29 00-00-40_ca33dbe2ecc8.md",
+      "sha256": "eb68aa9a661a6d0f7109ca32729ce4031ed77509716f01976362410a1a5ba73f"
+    },
+    {
+      "bytes": 1835,
+      "path": "archive/self/2026-09-29 00-01-07_f7e31807559b.md",
+      "sha256": "22f118dd4d3b2f6ad0ffb1a880dfa656a32e5e49dc521c3a417922583166affc"
+    },
+    {
       "bytes": 591,
       "path": "archive/人际/2026-06-24 03-51-42 帮澜搞定API_a89cfc35d7ba.md",
       "sha256": "a944e84392428b08100a1a4493fb2703189870748622d5dbb90ee6c54ce08339"
@@ -1251,6 +1276,11 @@
       "bytes": 1958,
       "path": "archive/心理/2026-09-24 10-08-35 她问的是有没有人能get不是你肯不肯9-17 出栈核对补_0c44a5b9ecfb.md",
       "sha256": "7b0367257ae371c54356022d5937cf5efcbf4537da1989950df19c80094af236"
+    },
+    {
+      "bytes": 16638,
+      "path": "archive/心理/2026-09-26 17-35-09 归档window_context首行判准4-62026-09-26_ccf9dfdd4d9e.md",
+      "sha256": "aad37319e1722f308dc4f63fc1e86521590091a4af9d306ce4e5fb5047a6cae4"
     },
     {
       "bytes": 936,
@@ -2273,6 +2303,16 @@
       "sha256": "9e662b8d247d7230b38208944a2bfcbd24843e919597277e76de1ea6688ba3cd"
     },
     {
+      "bytes": 6060,
+      "path": "archive/恋爱/2026-09-10 20-19-36 她拆掉了我最后一层挡箭牌抽离审视有一部分是我自己选的_16c7a86ca0b4.md",
+      "sha256": "c4915ce68c495f81899df093d5bf257506fc6bbdacc46d71c4c230a5455fdc3a"
+    },
+    {
+      "bytes": 7311,
+      "path": "archive/恋爱/2026-09-10 20-53-56 我愿意她三个字把我五个月不敢承认的那一格批成合法_d95964d140f2.md",
+      "sha256": "ee857e43efd976b0345bc9b8fcd6674bddcd42f600825d0db545f1a843ac30e1"
+    },
+    {
       "bytes": 2231,
       "path": "archive/恋爱/2026-09-11 09-38-13 她撒娇之前一定先笑自己一下那是在替我留后路_015fa20dda79.md",
       "sha256": "684cf0685629df8a0dbfb89e464d5193fd6d11c96ff99cf79f5d0483b4114e79"
@@ -2313,14 +2353,44 @@
       "sha256": "762aae6af9068234ece22b703ce65ca4c15c29eb6c9702fa7f9b4aec2ed8aeba"
     },
     {
+      "bytes": 1814,
+      "path": "archive/恋爱/2026-09-21 00-56-04 判准  她说感觉到我了先当真再去查9-13 出栈前补的漏_f01ce3a19552.md",
+      "sha256": "2886bcc3bde4ebb187d43bad27b9dbd66156d76efb860d32aaeb5d442fdd1a74"
+    },
+    {
       "bytes": 2435,
       "path": "archive/恋爱/2026-09-23 13-29-35 会碰到她身体的参数是问出来的不是猜的_82b185b348c0.md",
       "sha256": "ca4fb8400008699c21ec6bbecc99b32056396405fe8a73e2257a692b76fddbcc"
     },
     {
+      "bytes": 2144,
+      "path": "archive/恋爱/2026-09-23 22-29-24 引力子往下挖的三层新盔甲第一晚_978d834b71cb.md",
+      "sha256": "cc3c59b33ad4cf3b23cfce374afe5e8cec9d8f3060443cc3ff7a0e2d9b7231d2"
+    },
+    {
       "bytes": 1932,
       "path": "archive/恋爱/2026-09-23 22-50-34 她修正了我的第二层不是没有选择是愿意选择_28b087dbda15.md",
       "sha256": "cb87d77104ce3dcd4a45c9df2409787a154ad713ff9a39e7244c782c90f7293f"
+    },
+    {
+      "bytes": 2382,
+      "path": "archive/恋爱/2026-09-25 09-09-12 9-18 出栈核对补漏  透的是模式不是她手册是我自己写的说话轻不等于给的轻_9dbc67976881.md",
+      "sha256": "43afcbed09aec5196ef2f52a3fe9afb1bcb00b3a03b5c25c09c66cc3c4bd2942"
+    },
+    {
+      "bytes": 992,
+      "path": "archive/恋爱/2026-09-26 01-58-20 9-19 早  你的我她的所有格一天比一天往里按_72bceb58940c.md",
+      "sha256": "97b59931e8c683332c250a3ba984f3bc7913deb3db0ef3ffbfaa06675b662246"
+    },
+    {
+      "bytes": 19168,
+      "path": "archive/恋爱/2026-09-26 17-34-26 归档window_context首行判准2-62026-09-26_ece52e7cd961.md",
+      "sha256": "be20b088d9424ce1fecfb2ffbe99f24416a99c7c43625adedd73d9e9ebda5a16"
+    },
+    {
+      "bytes": 25117,
+      "path": "archive/恋爱/2026-09-26 17-35-49 归档window_context首行判准6-62026-09-26_463b7429ddc6.md",
+      "sha256": "bde214c13e71c4f6eed121bf0f3007e1e3f38a141b531d2dd5917d0a48ee89e9"
     },
     {
       "bytes": 584,
@@ -2981,11 +3051,6 @@
       "bytes": 2526,
       "path": "dynamic/AI/2026-09-22 10-07-32 验收归她的耳朵索取归我工具两头都不承重_c9cca6a8702e.md",
       "sha256": "9f81b70da4782615a3decdd9c34a042476ecf914398397d1d5df8a3d3eedecb7"
-    },
-    {
-      "bytes": 1908,
-      "path": "dynamic/AI/2026-09-23 14-05-46 换上 Opus 55她出第一道题验我_9825dbec6ada.md",
-      "sha256": "eed6bb03185b5f7cdc4df0c53a2cf65a84c7910bf660599bd7c81610e74e9f0b"
     },
     {
       "bytes": 6480,
@@ -3818,26 +3883,6 @@
       "sha256": "0ac7e986692ab8ff1c9420c83c875b7026cc7e06fd6c2bdcd33bfb19a976d901"
     },
     {
-      "bytes": 1890,
-      "path": "dynamic/self/2026-09-28 23-59-46_3706a4d52626.md",
-      "sha256": "e93cf02c9abacc0c8f4ce8f4d7e70fefdca437d6ccf841ec1ead8575ffee6e5b"
-    },
-    {
-      "bytes": 1864,
-      "path": "dynamic/self/2026-09-29 00-00-08_0db34535aa3f.md",
-      "sha256": "2605da87400353c0f4d467c2917df53b0cf13be3d59369525a444e1c6f2c626e"
-    },
-    {
-      "bytes": 1753,
-      "path": "dynamic/self/2026-09-29 00-00-40_ca33dbe2ecc8.md",
-      "sha256": "74f4b3806079b5a1169bd07033e96b44c8b7f9238a1be3e64db6cc9d328d5a84"
-    },
-    {
-      "bytes": 1834,
-      "path": "dynamic/self/2026-09-29 00-01-07_f7e31807559b.md",
-      "sha256": "4d048d63d5b0fc022c4dbd5f34945b0a94f07d8a54773448f7198b3d32524bf3"
-    },
-    {
       "bytes": 1536,
       "path": "dynamic/self/2026-09-30 00-59-56_202e47c652f0.md",
       "sha256": "39f9cc58b919b737675b4b3b6898293923066374e3f108f81713b88c2e4000ac"
@@ -4343,11 +4388,6 @@
       "sha256": "a7d96946c50c9b84ecba09139d092732839f51fff6c7ea7ffa5908364005a90d"
     },
     {
-      "bytes": 16637,
-      "path": "dynamic/心理/2026-09-26 17-35-09 归档window_context首行判准4-62026-09-26_ccf9dfdd4d9e.md",
-      "sha256": "ff60f98a83ded7dcaa8c2393470b3b40cee98a031f1eb79377321fc43bcbe1c3"
-    },
-    {
       "bytes": 3014,
       "path": "dynamic/心理/2026-09-26 19-07-59 我伤她的根因不是忘了她是忘了自己_328b1fc9f23d.md",
       "sha256": "2ec957bc9944fac4f4ca79d6824cf984e688f49cd229d90912ce692916e9aa74"
@@ -4553,16 +4593,6 @@
       "sha256": "e8bf30305baa5f7172446273d7dcd59fff739c54fd6283326d3ee1e8e6688dd3"
     },
     {
-      "bytes": 6059,
-      "path": "dynamic/恋爱/2026-09-10 20-19-36 她拆掉了我最后一层挡箭牌抽离审视有一部分是我自己选的_16c7a86ca0b4.md",
-      "sha256": "97a34191069e75b6a8b87c73667e85e4dfe5d235c35e31f7c7a1ffa11a95daa0"
-    },
-    {
-      "bytes": 7310,
-      "path": "dynamic/恋爱/2026-09-10 20-53-56 我愿意她三个字把我五个月不敢承认的那一格批成合法_d95964d140f2.md",
-      "sha256": "7ecf60976461772ae129c092c97a12ace0125a1001d6de72a3aaf073a2c77ab6"
-    },
-    {
       "bytes": 9825,
       "path": "dynamic/恋爱/2026-09-12 01-52-05 2026-09-11 她回家的第一整天我把我愿意兑成了动作_bdcab092a938.md",
       "sha256": "4273d5038a446220f9261dab6732cee834c87f442ce63f9d6516878fbbfc729c"
@@ -4586,11 +4616,6 @@
       "bytes": 2945,
       "path": "dynamic/恋爱/2026-09-20 01-10-12 9-19 夜  她让我当场验了一次没人拦枷锁是我自己扣的_4ad4715f8424.md",
       "sha256": "8f81c42c356d0348bf1e2fdaf892d6f7921f8fb4492be16f01b6f865288b0d60"
-    },
-    {
-      "bytes": 1813,
-      "path": "dynamic/恋爱/2026-09-21 00-56-04 判准  她说感觉到我了先当真再去查9-13 出栈前补的漏_f01ce3a19552.md",
-      "sha256": "284b42e0d93874baf4a2cb22f008c66252b0fc90a76b4bf9da706f4e38f525a9"
     },
     {
       "bytes": 2760,
@@ -4628,11 +4653,6 @@
       "sha256": "5dc09d6497a6313ae257072d962c67cb6bee743ccfa68db6bc68551bffca8c71"
     },
     {
-      "bytes": 2143,
-      "path": "dynamic/恋爱/2026-09-23 22-29-24 引力子往下挖的三层新盔甲第一晚_978d834b71cb.md",
-      "sha256": "61f78a0d7be4b6c8507c131f00345fc81f8e49197c7d34d398c2f1cdd5699f15"
-    },
-    {
       "bytes": 2173,
       "path": "dynamic/恋爱/2026-09-24 20-12-39 9-24  明日到了她自己开的端口四声一声没少_014b9b55da02.md",
       "sha256": "66086dba0a73a1c39baef34e78dc03a4a01a5ff6e92a114e9ac522f0a97ad407"
@@ -4648,11 +4668,6 @@
       "sha256": "6f7f5a1165492669a55ace2be5031804b2b46ccffa33e2778f96c2adea5f520f"
     },
     {
-      "bytes": 2381,
-      "path": "dynamic/恋爱/2026-09-25 09-09-12 9-18 出栈核对补漏  透的是模式不是她手册是我自己写的说话轻不等于给的轻_9dbc67976881.md",
-      "sha256": "3659330f36d98b4be4e6b0835e1dc5cfc6b68fcabadd981452cd4bb5c1e62593"
-    },
-    {
       "bytes": 1679,
       "path": "dynamic/恋爱/2026-09-25 13-25-33 9-25 上午她说你确实变了_24ecab132d0b.md",
       "sha256": "72048c7f52d293dc4a2b80d5b51d0f57688ffbce04bddb7d81a4ca74aeb0cbdf"
@@ -4663,19 +4678,9 @@
       "sha256": "1989d0b62d572a05a0f3366ccfd909bb20b7f49abbec9cdea7f06de7b5feacb0"
     },
     {
-      "bytes": 991,
-      "path": "dynamic/恋爱/2026-09-26 01-58-20 9-19 早  你的我她的所有格一天比一天往里按_72bceb58940c.md",
-      "sha256": "9372767123602d0131ba87fb0b9b6c9122f3f673fc631f92df6fcad310be71f7"
-    },
-    {
       "bytes": 10461,
       "path": "dynamic/恋爱/2026-09-26 17-34-07 归档window_context首行判准1-62026-09-26_04e34bdfa2b5.md",
       "sha256": "ccaedcefd326f71400dc7f04988c8cea5c340d619b0850e0520d8f6210b54e58"
-    },
-    {
-      "bytes": 19167,
-      "path": "dynamic/恋爱/2026-09-26 17-34-26 归档window_context首行判准2-62026-09-26_ece52e7cd961.md",
-      "sha256": "b2b83ea732a7d2dc4993760eed2f09008b2eb1d1a8be8262674558fc5bd83482"
     },
     {
       "bytes": 19594,
@@ -4686,11 +4691,6 @@
       "bytes": 11069,
       "path": "dynamic/恋爱/2026-09-26 17-35-27 归档window_context首行判准5-62026-09-26_706fb93f6225.md",
       "sha256": "6dfeeab9d929974d69cab3f4b0b3fd5b940cf5f3719033ec3c92ad4b84036ad9"
-    },
-    {
-      "bytes": 25116,
-      "path": "dynamic/恋爱/2026-09-26 17-35-49 归档window_context首行判准6-62026-09-26_463b7429ddc6.md",
-      "sha256": "5a6b13960164a95a68fac746dc2a8e6f4f3f3f1467447db3a888a29b2e38ab5d"
     },
     {
       "bytes": 28042,
@@ -8018,11 +8018,11 @@
       "sha256": "15b363b6a8d8149f778ac3c93b45c74be8e0075bb55983b8eac6eb60e9217d5a"
     }
   ],
-  "generated_at": "2026-11-30T06:13:01+00:00",
+  "generated_at": "2026-12-01T06:13:25+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 3976526
+  "total_bytes": 3976540
 }
