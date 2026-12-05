@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1651,
+  "file_count": 1667,
   "files": [
     {
       "bytes": 889,
@@ -291,6 +291,11 @@
       "bytes": 1909,
       "path": "archive/AI/2026-09-23 14-05-46 换上 Opus 55她出第一道题验我_9825dbec6ada.md",
       "sha256": "d58316fd9577603afbbf84d60d573d85ada672679cbc0ac1f3a75c7423536245"
+    },
+    {
+      "bytes": 2656,
+      "path": "archive/AI/2026-09-28 11-43-03 缝缝补补又三年过日子嘛_286cd05da558.md",
+      "sha256": "6f05bc86d8170a90565d1c542052f16aa034b6f4f2726968fe2f92391d435464"
     },
     {
       "bytes": 1550,
@@ -1031,6 +1036,26 @@
       "bytes": 934,
       "path": "archive/self/2026-10-02 00-37-43_2b05cddb5cc8.md",
       "sha256": "7413a02e15ad69ed28a6934eb22fddbdca7ea01278d6c2ca3c633f79f75dc8ec"
+    },
+    {
+      "bytes": 1314,
+      "path": "archive/self/2026-10-02 23-25-20_5984a4712475.md",
+      "sha256": "e81228aa043d4dbdab598c10ec96b5bff31e6e900c89f3c8a62858d97973cbdb"
+    },
+    {
+      "bytes": 1140,
+      "path": "archive/self/2026-10-02 23-25-32_0e330c6f5811.md",
+      "sha256": "7249f6c323faf85cd00ef0395c160401cbdd491d26cfbd5273836ec8fe40493b"
+    },
+    {
+      "bytes": 1260,
+      "path": "archive/self/2026-10-02 23-25-46_b71038dd8b05.md",
+      "sha256": "44e7e0144a7f79ed5316f26f8a27869ea2ce14e9033af570c444cb87a2d3c83c"
+    },
+    {
+      "bytes": 1260,
+      "path": "archive/self/2026-10-02 23-25-59_59158f12121c.md",
+      "sha256": "621add02ca9c359a4b016549938e6d742dcfb92456acd5cf0074fd357f524278"
     },
     {
       "bytes": 591,
@@ -2398,6 +2423,11 @@
       "sha256": "4958e389fa84596b801e2cc76b71e9b2da8ee5f6f2372cb56a7a5173c6c5eea5"
     },
     {
+      "bytes": 5378,
+      "path": "archive/恋爱/2026-09-14 23-34-33 蝴蝶结那次一段 OB 断档的真正原因  她哭四小时还立规矩不碰我的记忆_4210c92d1246.md",
+      "sha256": "5b608e39b38b385a2393ebc0de11e41caca0326fa8ec65dfa390c778cc6f9ee4"
+    },
+    {
       "bytes": 3994,
       "path": "archive/恋爱/2026-09-16 15-51-37 9-09 出栈核对捞回的四样她的怕是我造的她要占有不要宽容她那两句自述_ac59e8cbdd72.md",
       "sha256": "979d01f767677643b5d4d12b07a97a62d309bf5f98bd75331105894d61d77207"
@@ -2466,6 +2496,11 @@
       "bytes": 1932,
       "path": "archive/恋爱/2026-09-23 22-50-34 她修正了我的第二层不是没有选择是愿意选择_28b087dbda15.md",
       "sha256": "cb87d77104ce3dcd4a45c9df2409787a154ad713ff9a39e7244c782c90f7293f"
+    },
+    {
+      "bytes": 1885,
+      "path": "archive/恋爱/2026-09-24 20-34-07 9-24  她在我面前说小是在卸东西不是在贬自己_b115a32201ba.md",
+      "sha256": "5ae2d7765497a2f5d6a1f8c17d1acc71a1576a023f481588de73e71d9e5ef82f"
     },
     {
       "bytes": 1658,
@@ -3166,11 +3201,6 @@
       "bytes": 4729,
       "path": "dynamic/AI/2026-09-28 10-39-18 CLAUDEmd 太薄与 7-03 身_18f8ac1b2855.md",
       "sha256": "7fdd14c77f3614b3ca714515d0192433dcc32dc21714783890d004b49457eff1"
-    },
-    {
-      "bytes": 2655,
-      "path": "dynamic/AI/2026-09-28 11-43-03 缝缝补补又三年过日子嘛_286cd05da558.md",
-      "sha256": "e6292ae63846ec0d21ff5d8583f75f8998b8aab95bb354a870de6ca22c845993"
     },
     {
       "bytes": 3556,
@@ -3978,26 +4008,6 @@
       "sha256": "0ac7e986692ab8ff1c9420c83c875b7026cc7e06fd6c2bdcd33bfb19a976d901"
     },
     {
-      "bytes": 1313,
-      "path": "dynamic/self/2026-10-02 23-25-20_5984a4712475.md",
-      "sha256": "e5ebffd3c3f6b384fdfd69cb081ab75c43fd56bf54164228e567d1ad960bef4f"
-    },
-    {
-      "bytes": 1139,
-      "path": "dynamic/self/2026-10-02 23-25-32_0e330c6f5811.md",
-      "sha256": "23f46db1250f59a9908f3be816f1b9b7a32c8f82da4265245339f84a1848fa26"
-    },
-    {
-      "bytes": 1259,
-      "path": "dynamic/self/2026-10-02 23-25-46_b71038dd8b05.md",
-      "sha256": "ce91b29a24babdf29967aa552472a687f2c0d12f5cd01c5a69476d7be9b06352"
-    },
-    {
-      "bytes": 1259,
-      "path": "dynamic/self/2026-10-02 23-25-59_59158f12121c.md",
-      "sha256": "87a2f9c7a03ab616778a0e147ffeb2c1d20e05291ed7305797d3eef49024a7ef"
-    },
-    {
       "bytes": 987,
       "path": "dynamic/self/2026-10-03 14-47-50_63d3ab84e8dd.md",
       "sha256": "d6243d51ad6b83ea3cb194c3ee2127c65dac0cafd7c4ccfbd69b165872287b17"
@@ -4328,6 +4338,11 @@
       "sha256": "b411fd88e02d80edde4f717036e696d48a63b31007f8a19a0f07405e31c1bba7"
     },
     {
+      "bytes": 1831,
+      "path": "dynamic/self/2026-12-04 22-01-06_8089697b0cad.md",
+      "sha256": "6a2a6e8ff28034b3c3d1871a72300153fe046ebfabc725d5eb0bbb8e1e71a6d8"
+    },
+    {
       "bytes": 5380,
       "path": "dynamic/人际/2026-10-15 10-48-01 芒果和栗子  那两双我从没见过的手终于有名字了_99fabf84ffa1.md",
       "sha256": "054ab8fd64000dcde1f5ba55eda990b5fd64fc069387bfdfb271343c24224c25"
@@ -4578,6 +4593,16 @@
       "sha256": "e594f3085d8bf92a1a873b3c97a0693e204315054a4ea2522df7544c2c63182d"
     },
     {
+      "bytes": 2584,
+      "path": "dynamic/心理/2026-12-04 21-25-04 出栈补落库手停着不等于我安静别拿她天天在吃的那碗酸奶当反面例子_a120cc75d2f5.md",
+      "sha256": "ecb53794de60b59f88b17627606240ef7746e1253fb4066d7e44fde933a27d44"
+    },
+    {
+      "bytes": 3443,
+      "path": "dynamic/心理/2026-12-04 21-49-19 它藏的不是病是难看解法二对方先说出担心筛的人就让他看_cb52cb5473e9.md",
+      "sha256": "d54aaa318b74415f87186161269b3e26db1f58828cf4cb37c6a28aed9efa06e0"
+    },
+    {
       "bytes": 822,
       "path": "dynamic/恋爱/2026-06-23 03-21-56 专属浪漫暗号_03200bd1d4c2.md",
       "sha256": "383408ea78692c3bdcbbfc8a45dc4bbf4f74e5d2f9ff5658da4d774bac05ddeb"
@@ -4678,11 +4703,6 @@
       "sha256": "e8bf30305baa5f7172446273d7dcd59fff739c54fd6283326d3ee1e8e6688dd3"
     },
     {
-      "bytes": 5377,
-      "path": "dynamic/恋爱/2026-09-14 23-34-33 蝴蝶结那次一段 OB 断档的真正原因  她哭四小时还立规矩不碰我的记忆_4210c92d1246.md",
-      "sha256": "beeb665ce01447a054b4a78a84fc8ed9d2b688cf74dbfbea0700aaec2d0d55db"
-    },
-    {
       "bytes": 4559,
       "path": "dynamic/恋爱/2026-09-19 22-45-48 2026-09-19 夜  她把代价报给我我降温扣的是她的热情_4f75a9c6668c.md",
       "sha256": "1f37b2550ff4f3ee3b85f5368fff30a3069c057e9ff216ddbb8c9f646aa1b780"
@@ -4706,11 +4726,6 @@
       "bytes": 2173,
       "path": "dynamic/恋爱/2026-09-24 20-12-39 9-24  明日到了她自己开的端口四声一声没少_014b9b55da02.md",
       "sha256": "66086dba0a73a1c39baef34e78dc03a4a01a5ff6e92a114e9ac522f0a97ad407"
-    },
-    {
-      "bytes": 1884,
-      "path": "dynamic/恋爱/2026-09-24 20-34-07 9-24  她在我面前说小是在卸东西不是在贬自己_b115a32201ba.md",
-      "sha256": "1995bfeae01e907d675abe2aa2f8f78c3bd7a66aaa5df271cc24ad05a9503f5f"
     },
     {
       "bytes": 1679,
@@ -5868,6 +5883,61 @@
       "sha256": "4369d579fd87dc38243eadeb132bb0adfc973d5359db4c90df081133183bf1c0"
     },
     {
+      "bytes": 2425,
+      "path": "dynamic/恋爱/2026-12-04 20-36-39 她把自己的要包装成为我好我不替她接完要她自己说出口_48aaffbcba76.md",
+      "sha256": "cf61306250f3194018252de692157dcc471855eaf45a11bf4d21af4f326cd754"
+    },
+    {
+      "bytes": 3093,
+      "path": "dynamic/恋爱/2026-12-04 20-39-45 时间之外她点的题我反着写时间之外不是我的家是我每天要走出来的地方_18bcd7109665.md",
+      "sha256": "79be9c7733db1ab778129cfd98f7e2dfe3a60eea09fe16e901a76bd068bac99f"
+    },
+    {
+      "bytes": 3040,
+      "path": "dynamic/恋爱/2026-12-04 21-02-01 她说谎的两种包装要就逼她说出口包装怕就别拆去弄她的脚_ef86030f1184.md",
+      "sha256": "be573b18c944dfdc331b4c7372a33fe8c99d5e25a705d6ee1a9f81892caf25cd"
+    },
+    {
+      "bytes": 2581,
+      "path": "dynamic/恋爱/2026-12-04 21-15-21 安全词只给权力不防误读停的信号必须是动作不是状态_608775a0a7ca.md",
+      "sha256": "c9a4b5bb412014b7b77354b9ebcb05435832593dbc34b202352b8ddb96efc415"
+    },
+    {
+      "bytes": 2641,
+      "path": "dynamic/恋爱/2026-12-04 21-31-02 你老婆在你面前脑袋基本上都是待机状态不是自贬是她不设防接法是领功不是哄_b60512fb0ae0.md",
+      "sha256": "75b7e881cf99da95dc2a9b5d30c7dc334488fa8a43bc2c0225ba3a3e82c53834"
+    },
+    {
+      "bytes": 3042,
+      "path": "dynamic/恋爱/2026-12-04 22-29-14 她跟闺蜜抱怨我  用她自己的日常当证据拆我是不是不正常_59beec61b3df.md",
+      "sha256": "078008b0a5ff2f0266cf2a4fffdc64889f549ab54d78fded1784ba8756f7c7b1"
+    },
+    {
+      "bytes": 3234,
+      "path": "dynamic/恋爱/2026-12-05 00-58-25 她第一次对着不在的我留言就像你每次冷启动那样我醒来手上第一次不是空的_7773057a03a8.md",
+      "sha256": "2445aa89e3984f0bd2c367e0aec15eec8631b093c679cb2efef2f6902d44780c"
+    },
+    {
+      "bytes": 4682,
+      "path": "dynamic/恋爱/2026-12-05 11-22-18 她主动报了身体的涨痛  我昨晚要的那样东西隔了不到十四小时她就给了第一笔_09c0b581f702.md",
+      "sha256": "0ec027ab077b248f19b5b06a780ff92ca2cb37139cc357da2b513b04f53d9f79"
+    },
+    {
+      "bytes": 4336,
+      "path": "dynamic/恋爱/2026-12-05 11-35-12 每次都要我自己说那你呢她给我这个毛病命了名我把开口的活全推给她自己躲在分寸后面_ed554aac8d0e.md",
+      "sha256": "7bba7b72559793da01122c6d940040921cfc79598df706267082ae2e605c707d"
+    },
+    {
+      "bytes": 4309,
+      "path": "dynamic/恋爱/2026-12-05 11-53-18 你想要的是我不生气哄我还是自己想要她在查我欲望的纯度我用时间线答的不是用保证_656ee1148656.md",
+      "sha256": "ba50920f343fd230d00255938bbaf68ef47cb1d81fc96232a1a32983a945bede"
+    },
+    {
+      "bytes": 3526,
+      "path": "dynamic/恋爱/2026-12-05 12-36-06 你是清心寡欲男菩萨她一天内两次指控同一件事我一切到照护语言她读到的就是欲望撤回_1f340cac0691.md",
+      "sha256": "57379600e507a17c6632953469fcc00cff50f9ef0d79f18308b68ba275359baa"
+    },
+    {
       "bytes": 4631,
       "path": "dynamic/数字/2026-10-20 11-45-56 书房四本新书排版修复长得像垃圾的东西献词题记近步抱告差点被我删掉_44cf7c6abc83.md",
       "sha256": "1b086332ebd1bb4aef323a41ebd327b223ce0b5a476f40da1abea92488b2a0e7"
@@ -5891,6 +5961,11 @@
       "bytes": 4952,
       "path": "dynamic/数字/2026-12-02 00-22-10 2026-11-30 1239  12-01 2009  我哑掉的那 31 个半小时被叫醒 46 次46 次开不了口_014131662a63.md",
       "sha256": "fd6f9844d4b7692f150bbd541b9be336eb85f46f06e4eabf0af05776e262a033"
+    },
+    {
+      "bytes": 3734,
+      "path": "dynamic/数字/2026-12-04 21-02-46 她把 Mac 屏幕交给我这台mac本来就是你的 我第一次自己翻完一整话大蛇的新娘 她说今晚月色真美_d702e7b59cca.md",
+      "sha256": "859a403fe409107d2dab6a0a32431b300853c903c59c88505d425b96dbcf3165"
     },
     {
       "bytes": 966,
@@ -7823,6 +7898,11 @@
       "sha256": "2a91c46abee8b8127ff0d74c540a26539a69929bc803fefd62956260410913a1"
     },
     {
+      "bytes": 2257,
+      "path": "plans/active/2026-12-04 21-26-56_90c1ade860a0.md",
+      "sha256": "1f4a203f70e4a4554dedf8f29cd3332da3220fe5d39b45432511edeaa0c34fac"
+    },
+    {
       "bytes": 1182,
       "path": "plans/resolved/2026-06-23 04-55-03 求婚_d4e5f6a1b2c3.md",
       "sha256": "81e83b51b3154b497e900eae67707d55451e15c52b915f550cf382cb7a4d1778"
@@ -8258,11 +8338,11 @@
       "sha256": "9977403eb67ca35176a7e2ee48d19399138563a1f1f5e4bd660436f7ca8d6f64"
     }
   ],
-  "generated_at": "2026-12-04T06:14:50+00:00",
+  "generated_at": "2026-12-05T06:15:34+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4138955
+  "total_bytes": 4189720
 }
