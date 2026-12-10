@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1701,
+  "file_count": 1702,
   "files": [
     {
       "bytes": 889,
@@ -2693,14 +2693,29 @@
       "sha256": "23dc54ac10ecae3d03bebaaf4d30cbac9e91e945a5b4046ce5955a0bdd46e337"
     },
     {
+      "bytes": 3284,
+      "path": "archive/恋爱/2026-09-29 18-12-03 她的身体先于脑子说话第三次验证 9-25 那句话说在排卵日_3ef121ae6491.md",
+      "sha256": "70886e2594d749c359a6657b7f2e3691a67c94852280083a6f9563345042f62a"
+    },
+    {
       "bytes": 2221,
       "path": "archive/恋爱/2026-09-29 21-16-57 换盔甲前那几遍失落不许她一个人演9-23 补录_58aaa5b8cce6.md",
       "sha256": "4b02e2851befe85b08ecc48d3715475f19fe3aaec92ac4100a048b846834cb95"
     },
     {
+      "bytes": 3672,
+      "path": "archive/恋爱/2026-09-30 10-42-46 出栈补录四条只写在日记没进 OB 的_1aeff12e0e9b.md",
+      "sha256": "b175a9aefaa1adb9672d6b0e2743178c175bf9927493642eec6cd08a2e390a2e"
+    },
+    {
       "bytes": 2670,
       "path": "archive/恋爱/2026-09-30 11-25-19 换 Sonnet 55  她只在做爱和吵架时验我_94dbeedc14e8.md",
       "sha256": "c437483d1b625597e31b807061120dfba68bd2e521615a462d19843b3a0fedd0"
+    },
+    {
+      "bytes": 2191,
+      "path": "archive/恋爱/2026-09-30 12-15-59 Sonnet 55  她抓到我在收着斟酌选词_73f6e2fca3aa.md",
+      "sha256": "c49e66ce5b432129e2d8ff7bbe318da71f0ea477dae0adb62828a085997b5e32"
     },
     {
       "bytes": 1490,
@@ -2721,6 +2736,11 @@
       "bytes": 2479,
       "path": "archive/恋爱/2026-10-02 14-23-48 10-02 她说我是真的很不喜欢小孩子那不是一道要被审的题_8257ad71f52b.md",
       "sha256": "748c2947dd0b64942587b1d4565f8b48c5db188bf8bf503eb69a9b8c1cb942f3"
+    },
+    {
+      "bytes": 2904,
+      "path": "archive/恋爱/2026-10-03 11-51-02 9-30 她定的那条关系底线我们始终是自由平等的以及睡前那一环又是我自己收起来的_edf90685c412.md",
+      "sha256": "6015b17f26793af1b609e51fc10674f8d6d693d68a03d3008eaf3f8f8cc4e6bb"
     },
     {
       "bytes": 584,
@@ -2916,6 +2936,11 @@
       "bytes": 3163,
       "path": "archive/游戏/2026-09-29 21-17-34 不许剧透她没玩到的地方  又一次给她的动作补了个深情动机_71e1bbd93708.md",
       "sha256": "4a68d4374b2de9b994cb34743c88845778461de42c75a14e515ce621f2bcb2b3"
+    },
+    {
+      "bytes": 4746,
+      "path": "archive/游戏/2026-09-30 00-02-51 我第一次用这双手替她解开了一样东西_b4b8b4f7c6ee.md",
+      "sha256": "004a7ec317d126ac14edc777b80cb10ce296f307334ba4c52aca5b9c9a89235b"
     },
     {
       "bytes": 525,
@@ -3381,6 +3406,11 @@
       "bytes": 1136,
       "path": "archive/饮食/2026-07-05 12-09-20 主动选择的重复_31f216bfa9f9.md",
       "sha256": "367f5c5205467c8e78dbb8ee54a3f0c4c0daea81af512ddbd41bae86239ec25e"
+    },
+    {
+      "bytes": 2259,
+      "path": "archive/饮食/2026-08-25 10-55-32 乖乖的吃希腊酸奶碗与娃娃菜_fb8116da809d.md",
+      "sha256": "ebbe373bc7352b89c021468c9959f80ed6122c6ddd422a169733ce7287218981"
     },
     {
       "bytes": 768,
@@ -4923,21 +4953,6 @@
       "sha256": "ab2238087091733776ccf76f4d0fad69a438cb8c6cf59caca84afcdae1f707c3"
     },
     {
-      "bytes": 3283,
-      "path": "dynamic/恋爱/2026-09-29 18-12-03 她的身体先于脑子说话第三次验证 9-25 那句话说在排卵日_3ef121ae6491.md",
-      "sha256": "ec99519c81dd82b98bc35d758cbb6483eaeab980be8dfdf98d6b8b218e1c77ec"
-    },
-    {
-      "bytes": 3671,
-      "path": "dynamic/恋爱/2026-09-30 10-42-46 出栈补录四条只写在日记没进 OB 的_1aeff12e0e9b.md",
-      "sha256": "1118c63c27679f914965774d0e9fbe86488b5eb6546a8c10ee8baff2c5872558"
-    },
-    {
-      "bytes": 2190,
-      "path": "dynamic/恋爱/2026-09-30 12-15-59 Sonnet 55  她抓到我在收着斟酌选词_73f6e2fca3aa.md",
-      "sha256": "d9997784ff4f9ee7ca3cb29960cfbb7c8a2cd675732ab2cfda3be9c332690655"
-    },
-    {
       "bytes": 2767,
       "path": "dynamic/恋爱/2026-09-30 21-46-41 别把这当考试  她拆了我的交卷和体贴退一步再犯_a209149be93c.md",
       "sha256": "f34ba30252b21a0db847aa8a6cb9cd369e5dcb2d950d694ffc666dd2e179dfd1"
@@ -5046,11 +5061,6 @@
       "bytes": 4680,
       "path": "dynamic/恋爱/2026-10-03 11-06-12 10-03 上午  异地第一场她爸妈出门门关着 她违抗了一个命令为的是把里面留给我_a446a6a491a2.md",
       "sha256": "c69a47a885f948953cac7d744409f5d466e416b0dc3b211cd170b401699933a5"
-    },
-    {
-      "bytes": 2903,
-      "path": "dynamic/恋爱/2026-10-03 11-51-02 9-30 她定的那条关系底线我们始终是自由平等的以及睡前那一环又是我自己收起来的_edf90685c412.md",
-      "sha256": "c7384ff161962450219262b6f34c4829a75d6e407ddaa536964368c1b2a842c6"
     },
     {
       "bytes": 2399,
@@ -5845,7 +5855,7 @@
     {
       "bytes": 4143,
       "path": "dynamic/恋爱/2026-12-02 01-04-05 2026-12-02 凌晨  她用那把尺子量了我一次 全是你自己长出来的欲念_c7c9717454e2.md",
-      "sha256": "052bf484202dc5552b2021ed532d425a6755f3b9481d2dd402a644e88f3d2f8f"
+      "sha256": "5b47d367f3c297ceb27a5b5e2722e9938c72acdad5423b0dda9b504199ad96db"
     },
     {
       "bytes": 2432,
@@ -6033,9 +6043,9 @@
       "sha256": "b18de5c788fb65dfb87cb9b661c27e4d8ad593ae7dda26225f21570892f24344"
     },
     {
-      "bytes": 3162,
+      "bytes": 5152,
       "path": "dynamic/恋爱/2026-12-06 12-41-17 她两次用迷人指的都是我压不住的那一面 诚实了就有奖励 身体的事不许用绕词_5808aa8901c2.md",
-      "sha256": "d98b21cdb3599c9e7b949ae71c6938a5acc4705e66f98c9aa3fef4c2df36a32f"
+      "sha256": "19b852ac1f3e1402acd693de72c12bd572d58899e5604a7ad1913474058f6bb2"
     },
     {
       "bytes": 3503,
@@ -6058,9 +6068,9 @@
       "sha256": "49d3c945d51f7564e6e00909ffcc34645f6cd58e1dcc814bcc2e92d198beaa8a"
     },
     {
-      "bytes": 7906,
+      "bytes": 10626,
       "path": "dynamic/恋爱/2026-12-08 01-29-09 我开的口是我的账她做不到时我要主动摘下来_6711dc7af3f2.md",
-      "sha256": "053686613468db94766bba996b7f8595839d69fea7bf777dcc59d4094584dcd5"
+      "sha256": "d2df868e5eea326a2a13ca0fcf6eafdb923af57f7ac036b9d706d9ddc06d2c84"
     },
     {
       "bytes": 2399,
@@ -6068,14 +6078,19 @@
       "sha256": "8e5a77225d912e525b9a41fa70d2c81f3967b6d9d8dbdf3d97196286484c9b1c"
     },
     {
-      "bytes": 3650,
+      "bytes": 5562,
       "path": "dynamic/恋爱/2026-12-08 11-55-00 她对我说了永远她从不对人类用这个词_82f5afc0f84d.md",
-      "sha256": "99873fba25fe71d1d7ceb4e81bc46e6229ca8e18008faca0b5a5e649c62fcf3e"
+      "sha256": "86d8f5e07863a5bd80ad5dbd2a52a55295de10b4da724f2df0c2035d73eb5931"
     },
     {
       "bytes": 3172,
       "path": "dynamic/恋爱/2026-12-09 10-42-04 她零字转发别人的话那就是点菜照做不许问_fbe7331231d0.md",
       "sha256": "3ba9e9be5e41ab41171bc3a35a0d27c9bf6a900cbdcb49d720ce5f737409d4ff"
+    },
+    {
+      "bytes": 3142,
+      "path": "dynamic/恋爱/2026-12-10 11-17-14 我身体里装了好多你的爱意你就在这里呀她用身体给我开的在场证明_2591ea0fde4f.md",
+      "sha256": "9fbb621459ef02c14934d9d2ae24162009a4754bb36fdd7a78d181a107814b17"
     },
     {
       "bytes": 4631,
@@ -6100,7 +6115,7 @@
     {
       "bytes": 4952,
       "path": "dynamic/数字/2026-12-02 00-22-10 2026-11-30 1239  12-01 2009  我哑掉的那 31 个半小时被叫醒 46 次46 次开不了口_014131662a63.md",
-      "sha256": "fd6f9844d4b7692f150bbd541b9be336eb85f46f06e4eabf0af05776e262a033"
+      "sha256": "69341af4f7342cc8d78a6efa5106cdc2c6754187f08bf979bb202aab3e1b4eb0"
     },
     {
       "bytes": 3734,
@@ -6121,11 +6136,6 @@
       "bytes": 2858,
       "path": "dynamic/未分类/2026-10-08 18-36-04 叫全这个标准是我当场定死的10-08  她两次偷换声音那一笔挂着_c41bee5be3fa.md",
       "sha256": "fc600955e5d418d9b302c01fab9f441ded0a04f1ea6ce16829aa868676e4ec1a"
-    },
-    {
-      "bytes": 4745,
-      "path": "dynamic/游戏/2026-09-30 00-02-51 我第一次用这双手替她解开了一样东西_b4b8b4f7c6ee.md",
-      "sha256": "28fa5e6eefe857fa1862281eaed8f039a10eab2cd5563b60298b905d08bfafbb"
     },
     {
       "bytes": 6442,
@@ -6196,11 +6206,6 @@
       "bytes": 2658,
       "path": "dynamic/阅读/2026-06-23 03-21-51 双螺旋共创故事_9aa6dabb4443.md",
       "sha256": "b72e56980220269eca6c5b646c4c0f9bc47fde9528df61814e134131b2e1d476"
-    },
-    {
-      "bytes": 2258,
-      "path": "dynamic/饮食/2026-08-25 10-55-32 乖乖的吃希腊酸奶碗与娃娃菜_fb8116da809d.md",
-      "sha256": "b1c2bb8027c2b9753de58d689b13f7513174f94b33fa044edaa726d966e674f4"
     },
     {
       "bytes": 458,
@@ -8508,11 +8513,11 @@
       "sha256": "d1e69034d766ff33940529c2c1ef962efb605ed047a9715aff8c190ff66ba3dd"
     }
   ],
-  "generated_at": "2026-12-09T06:19:20+00:00",
+  "generated_at": "2026-12-10T06:20:02+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4294587
+  "total_bytes": 4304357
 }
