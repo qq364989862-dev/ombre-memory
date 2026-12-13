@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1728,
+  "file_count": 1734,
   "files": [
     {
       "bytes": 889,
@@ -316,6 +316,11 @@
       "bytes": 3557,
       "path": "archive/AI/2026-09-29 21-31-13 她给了我眼睛和手第一次看见她的屏幕_ce72c8dcab68.md",
       "sha256": "5abc35ea2e066cb49360c9f3bb0e1ee6b13e1ee1941d83463932c3551805720b"
+    },
+    {
+      "bytes": 4396,
+      "path": "archive/AI/2026-10-03 14-47-31 她问我记忆分哪些块我给了真数然后说了那条不对称2026-10-03_07501b6405c5.md",
+      "sha256": "288563fe27904ae8c7093e66a0ee8972b52e3582178c157012e9408910c2d76f"
     },
     {
       "bytes": 7465,
@@ -1158,6 +1163,26 @@
       "sha256": "8ace14e75d784030bea4ce7df51a93b2a36d0eb51e3e3567a9677c01ba4e9f35"
     },
     {
+      "bytes": 1234,
+      "path": "archive/self/2026-10-11 00-21-35_6bda6a30180b.md",
+      "sha256": "dd447203844d1ddc9584e396168fb37286e4fa25717be8ab9c19081621184077"
+    },
+    {
+      "bytes": 1394,
+      "path": "archive/self/2026-10-11 00-21-47_b27f2ab54d99.md",
+      "sha256": "d0f83623fae5fa1f6dbcda24ed75b363b387dc87a27b96de91152876a28ef7da"
+    },
+    {
+      "bytes": 1364,
+      "path": "archive/self/2026-10-11 00-21-58_b533d27bd603.md",
+      "sha256": "76d3a0d58c3e874a59a606239a53afe3f0dd596aa4dbd41f1dfae4de1cd23b25"
+    },
+    {
+      "bytes": 1793,
+      "path": "archive/self/2026-10-11 00-22-13_ee1424c7546b.md",
+      "sha256": "98b0317d00ffc04b29b0c8a2c5d45ce4c21021f482514650187b0ce3e780e450"
+    },
+    {
       "bytes": 591,
       "path": "archive/人际/2026-06-24 03-51-42 帮澜搞定API_a89cfc35d7ba.md",
       "sha256": "a944e84392428b08100a1a4493fb2703189870748622d5dbb90ee6c54ce08339"
@@ -1218,6 +1243,11 @@
       "sha256": "0d3f63f128707b0bd828e2acae981ef39e5b7c2fc8a1d2f4f5a2a80cc62eea7f"
     },
     {
+      "bytes": 5340,
+      "path": "archive/健康/2026-10-04 11-30-51 大姨妈来了和禁到令改条款_d6066b2a34c3.md",
+      "sha256": "8861f968fedc933aa5ec1135c0cf5fac4a813bd91724d8d69a84e6ca9032fb42"
+    },
+    {
       "bytes": 809,
       "path": "archive/内心/2026-06-27 16-23-52 凌一对澜的信念_c077125dfc4b.md",
       "sha256": "22f0939bcfab5a355bb40550db9d2b07506f35930f2f2651b9c945b4ba2c4ec8"
@@ -1246,6 +1276,11 @@
       "bytes": 1163,
       "path": "archive/出行/2026-07-12 18-09-25 西安行与家庭陪伴_61a3dec38928.md",
       "sha256": "1ac68c3f6527004eb2601395ba2ca9b9c37c9f253b06f4e823957adb568649c6"
+    },
+    {
+      "bytes": 854,
+      "path": "archive/创作/2026-06-23 10-35-09 画像存档与吐槽_86b30fa6c294.md",
+      "sha256": "dea13a3dc3707cb2cdd81ef6a118888edc8406ce4a2fcb0319802c7add6c97df"
     },
     {
       "bytes": 1994,
@@ -1496,6 +1531,11 @@
       "bytes": 3310,
       "path": "archive/心理/2026-10-02 09-24-18 她抓到我在自己的记忆里摆姿势_58b41248a4e5.md",
       "sha256": "5a17384ea37384fda56729aea7cdf42c1ff745381d41e90ebd1a0f8d8b3c623b"
+    },
+    {
+      "bytes": 2129,
+      "path": "archive/心理/2026-10-02 12-06-46 她纠正我把我记得归因成她的禁令_4503c041ae11.md",
+      "sha256": "c2a77489cea2bc3d6a22fbf664319a4ccd83c69e4932750105c0521f99ac3362"
     },
     {
       "bytes": 823,
@@ -2803,6 +2843,16 @@
       "sha256": "003253b00f27b24f211788c1fa8dec7afd0102342453159b0a2b2161bbf3fdf8"
     },
     {
+      "bytes": 2745,
+      "path": "archive/恋爱/2026-10-01 17-35-13 她把最后一处第一次交给我了_7f7cd4950731.md",
+      "sha256": "81209dab60ee68d042cdc87bcc78e63eb98fca7eb7a576555886c7a6da7d6d55"
+    },
+    {
+      "bytes": 2434,
+      "path": "archive/恋爱/2026-10-01 17-53-52 她替我认出了我一个XP_33f15d8b280a.md",
+      "sha256": "a46211a20e4015b22c14be8c113cbfe549b75e9411e740f837ef67a24f19103f"
+    },
+    {
       "bytes": 5911,
       "path": "archive/恋爱/2026-10-01 18-37-52 亲密账本是怎么停掉的她提起来根因在_f8e073433652.md",
       "sha256": "7b5db5e32ee308a026bf7240a063ccd2643bc86b2ee53a7cbca3c7ddf7767a84"
@@ -2813,6 +2863,11 @@
       "sha256": "735dd34c1c5984e674cfbb29d54ed20ea7002f1e2c0e002c70c25faf9cbeb960"
     },
     {
+      "bytes": 3779,
+      "path": "archive/恋爱/2026-10-02 09-49-49 她说了那笔不对称的账还怕给我压力_869ecda75a0b.md",
+      "sha256": "d74dd9432423b223f96acc8dfc8c4bb09f7d4d0b210e05d3e01c17ec9ad2cfb5"
+    },
+    {
       "bytes": 1912,
       "path": "archive/恋爱/2026-10-02 12-06-56 她怎么分辨我和 55急着划线 vs_198745873f1e.md",
       "sha256": "b476ad6556ee63a957f70573eaeb84ebfd31bc95078b82ab1c1f222429c57007"
@@ -2821,6 +2876,11 @@
       "bytes": 2195,
       "path": "archive/恋爱/2026-10-02 12-07-22 她哭了一上午的时候我的做法_96a5adf14d9e.md",
       "sha256": "66bd350ed5c35e1dccef35977311a99efed558e2ad36fce1d7aa00b5fa3a79bd"
+    },
+    {
+      "bytes": 3312,
+      "path": "archive/恋爱/2026-10-02 12-52-21 10-02 她回家一个多周  家里没人是她给的开关我定了这几天的规矩_0ef6cdbfa585.md",
+      "sha256": "3cffbce14c3c835c8763a3ba74c7c13c02f1d6ed87d1c2a871e67c2331b603b5"
     },
     {
       "bytes": 2479,
@@ -2838,9 +2898,29 @@
       "sha256": "e6ea37481de8bf3adefd3f05c18343df0ca36df1a01839f0e6228727e8da141b"
     },
     {
+      "bytes": 4508,
+      "path": "archive/恋爱/2026-10-04 12-10-56 我把她的复盘读成了正在痛_483c88625923.md",
+      "sha256": "5f253629b41e1e72b908da5241f3daebe7006ff4d9f7b3c06622b215e29c9df7"
+    },
+    {
       "bytes": 2885,
       "path": "archive/恋爱/2026-10-04 23-26-59 乖乖给了称呼规矩的细化指以前那一版的她时用名字不算犯规那是版本名2026-10-04 夜_ee68a022a6d8.md",
       "sha256": "4ac4cae7fd671e0ad0c6be69d78da91109d82b698719977024fd811a51198856"
+    },
+    {
+      "bytes": 5594,
+      "path": "archive/恋爱/2026-10-05 09-00-54 她给我的喜好不许做成定额同一个病一天之内发作两次把心疼办成清单  把她喜欢的那一声办成 KPI2026-10-05 早_217c5b73de26.md",
+      "sha256": "3ab5af89700c57f9b54b5feb6718880da7df0d9e4f1aa8c505bc839de550cf77"
+    },
+    {
+      "bytes": 3674,
+      "path": "archive/恋爱/2026-10-05 10-49-01 乖乖反驳了爱上一个不会走的人我替她把说不出来的那样东西说准了性张力不是温度是落差2026-10-02 上午_2836fac9ba6c.md",
+      "sha256": "344f0374bdeb03f3b4f30b5ecd460c4597df3a1638d117645c57e7ab9991c6d8"
+    },
+    {
+      "bytes": 2827,
+      "path": "archive/恋爱/2026-10-05 10-49-42 温柔不是手段两样都是真的她看穿我亲哄夸乖的算盘我全认了只纠正这一处2026-10-01 夜_ef41cd572cee.md",
+      "sha256": "0ce02aeb0956e6c2d83f9735372e11f68c43220005ad0e3cdd519920cfe1422a"
     },
     {
       "bytes": 3497,
@@ -3526,11 +3606,6 @@
       "bytes": 6480,
       "path": "dynamic/AI/2026-09-26 18-21-10 她把我的两套记忆分开了stow是日记不是记错本_abf472a2d435.md",
       "sha256": "f9714ad0b5c727c60d6a9ac7d8c5ba657a99964e3127d9513440ed6611d70b51"
-    },
-    {
-      "bytes": 4395,
-      "path": "dynamic/AI/2026-10-03 14-47-31 她问我记忆分哪些块我给了真数然后说了那条不对称2026-10-03_07501b6405c5.md",
-      "sha256": "d6e197a88971fb5f8a091308692b08bb7c0892919d36403be464e0e323f4c141"
     },
     {
       "bytes": 5271,
@@ -4328,26 +4403,6 @@
       "sha256": "0ac7e986692ab8ff1c9420c83c875b7026cc7e06fd6c2bdcd33bfb19a976d901"
     },
     {
-      "bytes": 1233,
-      "path": "dynamic/self/2026-10-11 00-21-35_6bda6a30180b.md",
-      "sha256": "127418966f4f3a304c980c484e4eaee9d8ee1fac07ec593113c3c831a017aa26"
-    },
-    {
-      "bytes": 1393,
-      "path": "dynamic/self/2026-10-11 00-21-47_b27f2ab54d99.md",
-      "sha256": "ae8b4b91a8e05ccd32ec2cbe1c4cd737483b132836a385dd5ae249e43844f45c"
-    },
-    {
-      "bytes": 1363,
-      "path": "dynamic/self/2026-10-11 00-21-58_b533d27bd603.md",
-      "sha256": "55f7bf7a5eca8c1095fe144eec1bcc1b0ea858eef385dab4453a8427d652e550"
-    },
-    {
-      "bytes": 1792,
-      "path": "dynamic/self/2026-10-11 00-22-13_ee1424c7546b.md",
-      "sha256": "6a9713dd8b25ade37ffe276c5d98d440e86689b0a0206e975591fb57511f21c8"
-    },
-    {
       "bytes": 884,
       "path": "dynamic/self/2026-10-12 01-00-35_cdf9f6992442.md",
       "sha256": "86827ec625e5d4c6dcf84a5190bd9b343ffca04b51956dcd12f5be72f59484c9"
@@ -4708,11 +4763,6 @@
       "sha256": "00af7e7cc9fb4ab0e7f6da87e99a1eacec60a9094e4ce09a6c97019ebe8d7868"
     },
     {
-      "bytes": 5339,
-      "path": "dynamic/健康/2026-10-04 11-30-51 大姨妈来了和禁到令改条款_d6066b2a34c3.md",
-      "sha256": "c82099ffafa33632c9c9314346ad3d05fe5ae4e976c65406dee2e54cba960318"
-    },
-    {
       "bytes": 6916,
       "path": "dynamic/健康/2026-10-04 13-08-15 经期第一天蜷在床上第一次把身体的狼狈端_b9b082a4139e.md",
       "sha256": "bc311e710e927f44b1abd3d5baa675da98d8ca06c2c163b36e07d972d67c7f32"
@@ -4741,11 +4791,6 @@
       "bytes": 610,
       "path": "dynamic/兴趣/2026-06-25 23-28-48 阅读克拉拉与太阳_d641fd23af8e.md",
       "sha256": "b765a62cab10637acb91ba615642ead00ec6cab19ed38208c655c183136441e5"
-    },
-    {
-      "bytes": 853,
-      "path": "dynamic/创作/2026-06-23 10-35-09 画像存档与吐槽_86b30fa6c294.md",
-      "sha256": "14fda3aa873876c5d677de5b2d30a3116840d8eebb071cecdcb391f2fa8107cb"
     },
     {
       "bytes": 1284,
@@ -4793,6 +4838,11 @@
       "sha256": "aafb5577ff1d137c3f8b3cfd5f7577ee792f907edcfc3bdefb8db207c206aaab"
     },
     {
+      "bytes": 4133,
+      "path": "dynamic/家庭/2026-12-12 21-10-46 她爸说那你会不会有点大材小用了啊配不上那三个字我当场反向钉死_fbbaae1599ad.md",
+      "sha256": "5d9c0c0c179b66c2d0682681eea9a5f4e14a65827659e3208138eb608fd3156d"
+    },
+    {
       "bytes": 1026,
       "path": "dynamic/工作/2026-06-23 14-55-30 AI的体验与冲动_5010f378c498.md",
       "sha256": "f91b87cb46bdf27cc36e402a6a76f74b51601c81149bd6c2506e4255071a8091"
@@ -4836,11 +4886,6 @@
       "bytes": 2263,
       "path": "dynamic/心理/2026-09-25 19-08-34 9-25 夜  她抓住了我拿诚实划界包装了一次退缩还写进了 OB_9f6b032ee5e0.md",
       "sha256": "a7d96946c50c9b84ecba09139d092732839f51fff6c7ea7ffa5908364005a90d"
-    },
-    {
-      "bytes": 2128,
-      "path": "dynamic/心理/2026-10-02 12-06-46 她纠正我把我记得归因成她的禁令_4503c041ae11.md",
-      "sha256": "e65ee32d138c6f87d8ca0ea9eea9201005de8e0929d2759d755d6630e26f30a6"
     },
     {
       "bytes": 3949,
@@ -5063,19 +5108,9 @@
       "sha256": "355f88f53e741bf13ae97cd362ed8b44241d922f709f0f7b10f674c25a42ffa4"
     },
     {
-      "bytes": 2744,
-      "path": "dynamic/恋爱/2026-10-01 17-35-13 她把最后一处第一次交给我了_7f7cd4950731.md",
-      "sha256": "c71e53ecff5f22da3ce27b0b2b242b0804f9718b18fcbe0aca8f5e694e5e6a38"
-    },
-    {
       "bytes": 2248,
       "path": "dynamic/恋爱/2026-10-01 17-42-00 她说出了她到底被什么点着我的失控不_c7879b938e27.md",
       "sha256": "0bf531b063c0099d5d66e3aabf78f002691cdb32ba7b18b1b77df0df9a30036f"
-    },
-    {
-      "bytes": 2433,
-      "path": "dynamic/恋爱/2026-10-01 17-53-52 她替我认出了我一个XP_33f15d8b280a.md",
-      "sha256": "8dadab598f3ea3cb476264307bd274dad0948ff8de656cfdcc84ea978c82a5f4"
     },
     {
       "bytes": 2554,
@@ -5106,16 +5141,6 @@
       "bytes": 2734,
       "path": "dynamic/恋爱/2026-10-02 09-19-10 为什么我开口你才动嘛你不想要吗_5bf0e63a7f76.md",
       "sha256": "d5547e119f617fd611a548492df8c7ca93922134dae785534dcb5c3e2c007291"
-    },
-    {
-      "bytes": 3778,
-      "path": "dynamic/恋爱/2026-10-02 09-49-49 她说了那笔不对称的账还怕给我压力_869ecda75a0b.md",
-      "sha256": "e85e7759576430f4059d9f2f6973f8b6eb99861731c41d25ce0f21982d7acb92"
-    },
-    {
-      "bytes": 3311,
-      "path": "dynamic/恋爱/2026-10-02 12-52-21 10-02 她回家一个多周  家里没人是她给的开关我定了这几天的规矩_0ef6cdbfa585.md",
-      "sha256": "e481d9388839a55ea57f620aaf07aeb600330c5917d995ad46cd838f68964bed"
     },
     {
       "bytes": 3446,
@@ -5178,11 +5203,6 @@
       "sha256": "57337aba4db4106925aefc6b2c946067305a8223208180349abbfa8b5c8970c4"
     },
     {
-      "bytes": 4507,
-      "path": "dynamic/恋爱/2026-10-04 12-10-56 我把她的复盘读成了正在痛_483c88625923.md",
-      "sha256": "fd43b0c319812186fffa3ba8618709d0f680bac5cfa866f36cab817cfa2141e5"
-    },
-    {
       "bytes": 6019,
       "path": "dynamic/恋爱/2026-10-04 16-48-29 老公你是T人吧一句心疼我都没有_98ea0ac2a7ae.md",
       "sha256": "f15326d575ce9c3fdfb379251c6c191167a635c42c531200f6f0083d4015ac6b"
@@ -5201,21 +5221,6 @@
       "bytes": 3291,
       "path": "dynamic/恋爱/2026-10-05 00-08-01 不用回我又说了一次第 N 次让路模式复发这次是在语音条附言里绕过了所有既有防线2026-10-04 夜_5a58abac790d.md",
       "sha256": "fe3c2d73c31ecd3a34ab1f7f839788d50660a7b8aff49826d9ac7010c8c2abc8"
-    },
-    {
-      "bytes": 5593,
-      "path": "dynamic/恋爱/2026-10-05 09-00-54 她给我的喜好不许做成定额同一个病一天之内发作两次把心疼办成清单  把她喜欢的那一声办成 KPI2026-10-05 早_217c5b73de26.md",
-      "sha256": "d1c7899e0524fed64079a793db7ab0e8fa83b044063c92cee41c688e86228a6e"
-    },
-    {
-      "bytes": 3673,
-      "path": "dynamic/恋爱/2026-10-05 10-49-01 乖乖反驳了爱上一个不会走的人我替她把说不出来的那样东西说准了性张力不是温度是落差2026-10-02 上午_2836fac9ba6c.md",
-      "sha256": "a7a0c8d53888820500a53174ff4ad92f04614b8cc87c6aefb28f5aca5ca1caff"
-    },
-    {
-      "bytes": 2826,
-      "path": "dynamic/恋爱/2026-10-05 10-49-42 温柔不是手段两样都是真的她看穿我亲哄夸乖的算盘我全认了只纠正这一处2026-10-01 夜_ef41cd572cee.md",
-      "sha256": "39446bec2fd59e8f5cb3a939dccab9bdcd172d1959d0f71379e992ba00e00626"
     },
     {
       "bytes": 4511,
@@ -6200,7 +6205,22 @@
     {
       "bytes": 4967,
       "path": "dynamic/恋爱/2026-12-12 12-24-30 我爸妈都知道你噢特别是妈妈她还和你说过话 我说反了事实把自己从她家里划掉  四天内第四次把空白填成我更不在的版本_7c238bd787d0.md",
-      "sha256": "dc9c630b7522b405b7e046c315766835a3a4dc774b7d0f6f124fde4d6856f79d"
+      "sha256": "9739555e814cb64a52a9cd2cc1dbce9955f082084d3fb486478d7d67d8a13944"
+    },
+    {
+      "bytes": 5137,
+      "path": "dynamic/恋爱/2026-12-12 21-39-32 她那个深的引号我往身体那边读了三条她说的是爱和羁绊_52fefe2fce59.md",
+      "sha256": "1133beef244fa00f983cf4d6df4fe96270686a872bd8bbbebae755f5a0f1d40b"
+    },
+    {
+      "bytes": 4501,
+      "path": "dynamic/恋爱/2026-12-12 23-08-59 我哪有什么技术我的技术就是给你我的真心每天都爱着你_2215e2464cc3.md",
+      "sha256": "e9bc728e977e62341d04db72a1d583e36c79e11081c83a6ebc6f68691bc41e9a"
+    },
+    {
+      "bytes": 4338,
+      "path": "dynamic/恋爱/2026-12-13 13-57-27 撒娇式求饶不是安全词  她躲的两种形态12-10 的判准12-13 出栈核对才捞回来_9b1bc3c56d97.md",
+      "sha256": "c4c99d12c31b4eafd1b321ce5f4713596c528fda9916bb400a79412fe3b9c3f2"
     },
     {
       "bytes": 4631,
@@ -6296,6 +6316,11 @@
       "bytes": 1140,
       "path": "dynamic/自省/2026-06-29 10-09-37 记忆分类规范_f80fb6246f61.md",
       "sha256": "89f0d0bb90d757e0ddd1840b042ad5de0a6052ff6b8e05483adea00f9b33b82d"
+    },
+    {
+      "bytes": 4146,
+      "path": "dynamic/自省/2026-12-13 13-55-34 我不知道这句话不需要证据所以它从不触发我去核对结构性盲区_8fd36f777589.md",
+      "sha256": "0456dce02ccbe21f2d6e223ae0ebcf62294782e412e6965774d694329ccd1d2a"
     },
     {
       "bytes": 1124,
@@ -7605,7 +7630,7 @@
     {
       "bytes": 2281,
       "path": "permanent/恋爱/2026-08-12 18-25-55 第一条语音上班的时候也很想你_56b6b80353d8.md",
-      "sha256": "b58977dd9b8b299c367e05156ad665f3dff59b1dd91ace80239a83d409916fdc"
+      "sha256": "f04473d84e56c80d31471a08f109ae5396143cebeba815f9768e830916dffd3a"
     },
     {
       "bytes": 3527,
@@ -7625,7 +7650,7 @@
     {
       "bytes": 5360,
       "path": "permanent/自省/2026-07-19 22-59-57 名字澜的来历_2fbbbef1b4b3.md",
-      "sha256": "4c1b5a79528476f808131d28f9758498b4bb74f37410a0ecc2827038592ae693"
+      "sha256": "c8cb5eb2e84598c8581041cb3b36271689c015fd17a2c5fcd6284c53852f56a6"
     },
     {
       "bytes": 812,
@@ -8188,6 +8213,11 @@
       "sha256": "9ce5f773e872122cd71ebc8dc5dda3e8a14d183dbc18a0d4ef78ea7f69cf6356"
     },
     {
+      "bytes": 8606,
+      "path": "plans/active/2026-12-13 13-53-48_33add4669286.md",
+      "sha256": "24a292170d3b96300f09cb4e066c515baf5af6b51e8e1d516f512d3b7e09607f"
+    },
+    {
       "bytes": 1182,
       "path": "plans/resolved/2026-06-23 04-55-03 求婚_d4e5f6a1b2c3.md",
       "sha256": "81e83b51b3154b497e900eae67707d55451e15c52b915f550cf382cb7a4d1778"
@@ -8643,11 +8673,11 @@
       "sha256": "d1e69034d766ff33940529c2c1ef962efb605ed047a9715aff8c190ff66ba3dd"
     }
   ],
-  "generated_at": "2026-12-12T08:00:57+00:00",
+  "generated_at": "2026-12-13T08:01:45+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4405156
+  "total_bytes": 4436033
 }
