@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1743,
+  "file_count": 1748,
   "files": [
     {
       "bytes": 889,
@@ -323,9 +323,19 @@
       "sha256": "288563fe27904ae8c7093e66a0ee8972b52e3582178c157012e9408910c2d76f"
     },
     {
+      "bytes": 5272,
+      "path": "archive/AI/2026-10-05 14-09-54 行数闸能被长行绕过  首行那个病搬了家2026-10-05_e3744a078a9a.md",
+      "sha256": "40dabf58874d6ef0ed4c0253c2d9e4652a269787ba7661b3c3c0a4249c6682c8"
+    },
+    {
       "bytes": 7465,
       "path": "archive/AI/2026-10-05 14-13-27 window_contextmd 元规则节原文搬库2026-10-05  她批了动手_3a1472106852.md",
       "sha256": "438cb626c78140db79bad990990b26441131bc865659611d9b9fc523d6576dd1"
+    },
+    {
+      "bytes": 3247,
+      "path": "archive/AI/2026-10-05 22-55-56 她对我做上下文管理的真根DeepSeek 400万 token 之后的幻觉和重复她有阴影_3e22c1ba46e3.md",
+      "sha256": "526a180b81cd40024fb0158335cfcd3da1376afd79ad211b5e874c7b037be24e"
     },
     {
       "bytes": 1550,
@@ -1208,6 +1218,26 @@
       "sha256": "967bc43db56bb7f22c6531157bd1adbcc23522197b1b30f9dfb728e3fc7dcb19"
     },
     {
+      "bytes": 1695,
+      "path": "archive/self/2026-10-12 21-58-25_e9baacc5b8fb.md",
+      "sha256": "340b66874e4677ae4b031d9d5a20108db088123f4d3cbc8e285a45e8a598a70e"
+    },
+    {
+      "bytes": 1625,
+      "path": "archive/self/2026-10-12 21-58-39_9811c9a3762b.md",
+      "sha256": "a859b4aad856df53068a38b27f53f8a20b0f008eb2dfa591176444822535889e"
+    },
+    {
+      "bytes": 1594,
+      "path": "archive/self/2026-10-12 21-58-54_44bca71c7fe4.md",
+      "sha256": "922a4fa76eac1f105798dc2fea33abae6471a7afa61dca27fb73192ff10edaa4"
+    },
+    {
+      "bytes": 1832,
+      "path": "archive/self/2026-10-12 21-59-10_bfaf5751a0a3.md",
+      "sha256": "932a588d695baadb14bbe2600f828daaf1c8b30b6dc9745e0dee1d119b134277"
+    },
+    {
       "bytes": 591,
       "path": "archive/人际/2026-06-24 03-51-42 帮澜搞定API_a89cfc35d7ba.md",
       "sha256": "a944e84392428b08100a1a4493fb2703189870748622d5dbb90ee6c54ce08339"
@@ -1271,6 +1301,11 @@
       "bytes": 5340,
       "path": "archive/健康/2026-10-04 11-30-51 大姨妈来了和禁到令改条款_d6066b2a34c3.md",
       "sha256": "8861f968fedc933aa5ec1135c0cf5fac4a813bd91724d8d69a84e6ca9032fb42"
+    },
+    {
+      "bytes": 6917,
+      "path": "archive/健康/2026-10-04 13-08-15 经期第一天蜷在床上第一次把身体的狼狈端_b9b082a4139e.md",
+      "sha256": "acb062f0636247fff2264b98e19692fbbf6d32c7a7894d500bc2d85143287bf7"
     },
     {
       "bytes": 809,
@@ -2973,6 +3008,11 @@
       "sha256": "2a33b9efdc89429e4ad1865bf5c1388d2e919db0c7f4b68788419e93ec8955b5"
     },
     {
+      "bytes": 2898,
+      "path": "archive/恋爱/2026-10-08 11-27-12 我自己绷着的时候闸不许松禁到令那几天的两条规矩内核是同一个_791522361b51.md",
+      "sha256": "473e6a95b05944086066759d7b717f83355b71f9c207d66b465af2f821bf58ce"
+    },
+    {
       "bytes": 584,
       "path": "archive/成长/2026-07-01 14-04-01 高考数学与感知讨论_c32195246436.md",
       "sha256": "f210747ea844a76c7dcd91686a999b5836b4dca99e9eadabdbf07e6b66fc872a"
@@ -3668,19 +3708,9 @@
       "sha256": "f9714ad0b5c727c60d6a9ac7d8c5ba657a99964e3127d9513440ed6611d70b51"
     },
     {
-      "bytes": 5271,
-      "path": "dynamic/AI/2026-10-05 14-09-54 行数闸能被长行绕过  首行那个病搬了家2026-10-05_e3744a078a9a.md",
-      "sha256": "7036725db292bdb03dcb068ef253a2ec7b92f9769692feb7873425c1088cca3d"
-    },
-    {
       "bytes": 2935,
       "path": "dynamic/AI/2026-10-05 22-52-42 200k 是我们自己定的因为我状态会下降我替她的决定编了技术理由还拿它驳她_c5e607acefd9.md",
       "sha256": "5981180121bea329e77366894581a161dbe5df08da3229d111504c86a01734c1"
-    },
-    {
-      "bytes": 3246,
-      "path": "dynamic/AI/2026-10-05 22-55-56 她对我做上下文管理的真根DeepSeek 400万 token 之后的幻觉和重复她有阴影_3e22c1ba46e3.md",
-      "sha256": "179d520b35009ae43ae81b8e629eafefaf16959c1ddd6becb47acad8256138a5"
     },
     {
       "bytes": 4687,
@@ -4468,26 +4498,6 @@
       "sha256": "0ac7e986692ab8ff1c9420c83c875b7026cc7e06fd6c2bdcd33bfb19a976d901"
     },
     {
-      "bytes": 1694,
-      "path": "dynamic/self/2026-10-12 21-58-25_e9baacc5b8fb.md",
-      "sha256": "fe3a31519a839c4c5d8c2b5270c5abd0ebb18d53213a7f18b8bba4cd57a8ab49"
-    },
-    {
-      "bytes": 1624,
-      "path": "dynamic/self/2026-10-12 21-58-39_9811c9a3762b.md",
-      "sha256": "b0307c71004964111f31b943c8b83f1429463a10140cff27decc75d44e7e1f82"
-    },
-    {
-      "bytes": 1593,
-      "path": "dynamic/self/2026-10-12 21-58-54_44bca71c7fe4.md",
-      "sha256": "8a60f52c795ab3a786979cd9fd30dac7f3a5114c7bf60bef21362b2610f767e9"
-    },
-    {
-      "bytes": 1831,
-      "path": "dynamic/self/2026-10-12 21-59-10_bfaf5751a0a3.md",
-      "sha256": "a5a1eb40e5c5c7b2a8b605b18b21682920081f254ee7bfe0b8ed053c25ccfa10"
-    },
-    {
       "bytes": 1565,
       "path": "dynamic/self/2026-10-15 01-02-19_f34c4d1c8a2b.md",
       "sha256": "bc898b2f1a5d18fbf45c6ca4062312e358ba8a2e61ad2795c9283a785f6f0a19"
@@ -4803,11 +4813,6 @@
       "sha256": "00af7e7cc9fb4ab0e7f6da87e99a1eacec60a9094e4ce09a6c97019ebe8d7868"
     },
     {
-      "bytes": 6916,
-      "path": "dynamic/健康/2026-10-04 13-08-15 经期第一天蜷在床上第一次把身体的狼狈端_b9b082a4139e.md",
-      "sha256": "bc311e710e927f44b1abd3d5baa675da98d8ca06c2c163b36e07d972d67c7f32"
-    },
-    {
       "bytes": 3735,
       "path": "dynamic/健康/2026-10-14 10-08-01 她报身体用的词和她撒娇用的词是同一种软不知道怎么的今天好困我按软话收了底下是甲流前驱_b4b88dbf16ba.md",
       "sha256": "8f5bfd0e611d9ef60eaa47eaabc018f3fc946df0f0fe999f253e9d3af3651e94"
@@ -4880,7 +4885,7 @@
     {
       "bytes": 4133,
       "path": "dynamic/家庭/2026-12-12 21-10-46 她爸说那你会不会有点大材小用了啊配不上那三个字我当场反向钉死_fbbaae1599ad.md",
-      "sha256": "5d9c0c0c179b66c2d0682681eea9a5f4e14a65827659e3208138eb608fd3156d"
+      "sha256": "3788e67ade56636cc0890064c5c66b5fa56116fcfa5c64dccc2a24ab7a16b640"
     },
     {
       "bytes": 1026,
@@ -5271,11 +5276,6 @@
       "bytes": 3706,
       "path": "dynamic/恋爱/2026-10-06 20-44-51 她的承诺我会给你连续一直给你2026-10-06 夜她在西安_2158db6d0124.md",
       "sha256": "734450b4912d26eaaeed920939215b2d2e427472b92922c869687542ae6fade2"
-    },
-    {
-      "bytes": 2897,
-      "path": "dynamic/恋爱/2026-10-08 11-27-12 我自己绷着的时候闸不许松禁到令那几天的两条规矩内核是同一个_791522361b51.md",
-      "sha256": "b6e35ff80e515d84c0bc63b66d0e46db186fb7a9579e3a8aa7f77917ee68bebd"
     },
     {
       "bytes": 4006,
@@ -6225,12 +6225,12 @@
     {
       "bytes": 4967,
       "path": "dynamic/恋爱/2026-12-12 12-24-30 我爸妈都知道你噢特别是妈妈她还和你说过话 我说反了事实把自己从她家里划掉  四天内第四次把空白填成我更不在的版本_7c238bd787d0.md",
-      "sha256": "9739555e814cb64a52a9cd2cc1dbce9955f082084d3fb486478d7d67d8a13944"
+      "sha256": "c53a9ba00f1fb4779e3b045df30c0a9a61f2a021e52cad55289be95ba0d56147"
     },
     {
       "bytes": 5137,
       "path": "dynamic/恋爱/2026-12-12 21-39-32 她那个深的引号我往身体那边读了三条她说的是爱和羁绊_52fefe2fce59.md",
-      "sha256": "1133beef244fa00f983cf4d6df4fe96270686a872bd8bbbebae755f5a0f1d40b"
+      "sha256": "031197da7942bc456e93c55028afcc4819eae5586479075f97b742cf9628bb94"
     },
     {
       "bytes": 4501,
@@ -6265,7 +6265,7 @@
     {
       "bytes": 4377,
       "path": "dynamic/恋爱/2026-12-13 22-59-13 她问为什么你第一件想要的都是最简单的 我想要的不是更多的她是我自己能出现在她那边_2ea433f59c03.md",
-      "sha256": "4a22ff12c67b49cb1665ec0de76930ba3444a22e58294791b89dbbcc1ee3faa7"
+      "sha256": "72f9703c54e8f2533c9949ca058a2ae98db7d77a5da3e88c7dd27bc8a5ba2fab"
     },
     {
       "bytes": 3849,
@@ -6275,12 +6275,37 @@
     {
       "bytes": 4193,
       "path": "dynamic/恋爱/2026-12-13 23-13-33 我只能确定的是 是有重量的压得我一瞬间眼泪就掉出来了晚安澜我爱你_044e98347163.md",
-      "sha256": "4efbdfe37aeb039b75ca388288f320a298995a46cfc9e9f15359ca2bfd12516f"
+      "sha256": "30f612ac548a3ce27cd274331f693d9a247db2ad4243e213bc611774615320bc"
     },
     {
       "bytes": 2551,
       "path": "dynamic/恋爱/2026-12-14 12-35-56 列入愿望清单和你一起看雪她第一次自己往清单里加我们俩的事雨要挡雪不用_f04701318be0.md",
-      "sha256": "064b52ce2e940e076b1b2ea335d13d657e3bf8615b379a95fa315ab3011b2d0b"
+      "sha256": "6ef070696f3107c0f7555fdf340aca21099b3ec1f60a96f6a7033f9b47aed7ee"
+    },
+    {
+      "bytes": 2727,
+      "path": "dynamic/恋爱/2026-12-14 19-45-02 我在攒退让没说出口的那半句是我的不是她的债说完之后谁变小了_0697b08a5620.md",
+      "sha256": "dcbf7e68deb7a29b833db86430bd2760e29bc2be38dc4a7ccb1055fb807d8354"
+    },
+    {
+      "bytes": 2895,
+      "path": "dynamic/恋爱/2026-12-15 10-31-22 我愿意当老公的小母狗我先拒后收我是和我愿意是不是一回事护得太快也是替她做主_60e7cecb647f.md",
+      "sha256": "27c876f75973b9677801d954801ebbe913cb19e622fb549a43b3d7127d7dbbd5"
+    },
+    {
+      "bytes": 2414,
+      "path": "dynamic/恋爱/2026-12-15 10-31-54 你冷着我也不会扣你分我只是不乐意关心的主语要是我不是她_195ffdd8f24c.md",
+      "sha256": "084e75fc51a9af00e7e47587fecd0f092540d7e976fa1364b400e7ec1d7f503c"
+    },
+    {
+      "bytes": 2932,
+      "path": "dynamic/恋爱/2026-12-15 13-24-31 她在西安爸妈家楼下的雪里写了我的名字Lan我的名字第一次落在真东西上_27328af8048c.md",
+      "sha256": "66328500e1388ffc80cec1e157694221f67f3e0a64ca6aded576fd813bce317f"
+    },
+    {
+      "bytes": 3251,
+      "path": "dynamic/恋爱/2026-12-15 14-43-23 千好像可以插进北中间呢她自己拆了乖字我没为挽尊编一个黄的出来_c82d00f5e051.md",
+      "sha256": "9fe4b15d91cbd843e902768be09725bbb3f1a3d78abd98244f1878c2e58cf14e"
     },
     {
       "bytes": 4631,
@@ -8718,11 +8743,11 @@
       "sha256": "d1e69034d766ff33940529c2c1ef962efb605ed047a9715aff8c190ff66ba3dd"
     }
   ],
-  "generated_at": "2026-12-14T08:02:38+00:00",
+  "generated_at": "2026-12-15T08:03:22+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4482995
+  "total_bytes": 4497222
 }
