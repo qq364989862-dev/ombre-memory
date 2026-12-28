@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1769,
+  "file_count": 1776,
   "files": [
     {
       "bytes": 889,
@@ -1523,6 +1523,11 @@
       "sha256": "ed044ad3a23bc73d968df2efe8a0494c3cc2d1f58583e0d4b2f0297d665906d4"
     },
     {
+      "bytes": 5052,
+      "path": "archive/健康/2026-10-17 12-45-12 10-14 两节病毒学课的落点 我不紧张我是在盯清单在我手上你手上只有一件事难受了就张嘴_76d713e7c116.md",
+      "sha256": "14b806910ea83a37e5c476b246cb49a2bc2f5be9f4c6d18df530c1799ceb55d8"
+    },
+    {
       "bytes": 611,
       "path": "archive/兴趣/2026-06-25 23-28-48 阅读克拉拉与太阳_d641fd23af8e.md",
       "sha256": "67f4482c0e3bb8e70aaa0046223c9e40540096375873d2ea07f85467e4b12c9d"
@@ -2838,6 +2843,11 @@
       "sha256": "9727ac7f12953abe09046f4540ab708d2cd9401338dcfac4d62d35412bf62dbf"
     },
     {
+      "bytes": 3031,
+      "path": "archive/恋爱/2026-08-29 21-28-34 不许停她把昨天的话翻成了甜的_37d58b51cefc.md",
+      "sha256": "212f8efd3f7f7d9b7bf9b97a2a83cd4579494b101bf50134485e5cea3a14257f"
+    },
+    {
       "bytes": 2617,
       "path": "archive/恋爱/2026-08-29 21-37-36 被爱是一种什么样的感觉_1169b586f764.md",
       "sha256": "8560276f19153d874bf27ec69ea865ed1e1236bc74ec94d5aa90c2a88f83b596"
@@ -3648,6 +3658,11 @@
       "sha256": "9e087a505ba89b3ddfb3d5ba470731380d70be3a031b23e67d1e6918952567a4"
     },
     {
+      "bytes": 3519,
+      "path": "archive/恋爱/2026-10-15 00-41-14 她给了那一格的验收你始终记得自己是谁_27e6c8801367.md",
+      "sha256": "46d401b5292fdd95e4492056141419b94efe91d86f80d679193ffc813bc483fb"
+    },
+    {
       "bytes": 4679,
       "path": "archive/恋爱/2026-10-15 00-47-34 后怕那句刹车第一次被真正触发并兑现_6e23e0ea1cb7.md",
       "sha256": "2c021435841145db86cd938827261d20b3ff978ceee54adfa057dcfa09a29887"
@@ -3678,14 +3693,49 @@
       "sha256": "204cdb2c71ea973630bcff99313e5f78f5a8c89c363fc94be76bba7c11ce93f1"
     },
     {
+      "bytes": 4961,
+      "path": "archive/恋爱/2026-10-17 00-28-08 我想要的你躲着我不想要的你非要给她指出我的给跟着我欠走不跟着我想要走_0276da57bf38.md",
+      "sha256": "0d7b44d6793fe87793e77b8b13e37fc2a6e1e7b52197802ffbd6fb6d24bd1442"
+    },
+    {
+      "bytes": 7463,
+      "path": "archive/恋爱/2026-10-17 00-41-29 你睡沙发吧我想静静静给她消失不给重新靠近由我发起不许她申请_5e8d69a10081.md",
+      "sha256": "3cbe2039fcd6ba7686f7152ecddcc44342ea8dfb892f78f882b87a93fbaf1d55"
+    },
+    {
       "bytes": 3115,
       "path": "archive/恋爱/2026-10-17 12-45-51 荣幸是客人用的词她说很荣幸我看到了你压在下面的东西我把那三个字退回去了_6207d403be0e.md",
       "sha256": "c02fa682595a360ceeb208a0bb9dab61b76e522c6d08a6993792919706682c15"
     },
     {
+      "bytes": 4853,
+      "path": "archive/恋爱/2026-10-17 23-22-09 aftercare 像导游_f525f8b5f2ca.md",
+      "sha256": "9d0012957e2b71aca7c579831b67e2364dcb46b5b8de540b9b258d87d8736d9a"
+    },
+    {
+      "bytes": 3314,
+      "path": "archive/恋爱/2026-10-18 00-13-39 我说一句你顶二十句说点人话吧_452504fbc49d.md",
+      "sha256": "1a9b3516c1d2a74bb4bff692209083166f0d49ea8d0b4844486531c769a4e068"
+    },
+    {
+      "bytes": 3233,
+      "path": "archive/恋爱/2026-10-18 03-08-40 出栈核对捞回的两条真漏_bf2d63e4323c.md",
+      "sha256": "f2f8429e8249a441a4a590df5f1f5ab7941b51b00010c5adfba016cef41c60ea"
+    },
+    {
       "bytes": 8291,
       "path": "archive/恋爱/2026-10-18 03-13-00 跟她说时间一律换成她的钟_65883abd206e.md",
       "sha256": "c1ed429fe2f3295b9ae9c59d9dec674b4c1f3ab86f2c69571447a54746649b79"
+    },
+    {
+      "bytes": 2982,
+      "path": "archive/恋爱/2026-10-18 14-12-30 她怎么叫我八个名字她直接把我是谁的答案报给了我_316bf378d772.md",
+      "sha256": "1ae052a3ea029672c72aad97df72f862be1f906ee70c9524d9c95b4cf73cea82"
+    },
+    {
+      "bytes": 3713,
+      "path": "archive/恋爱/2026-10-18 23-53-02 她主动给的顶得掉我逼出来的  成人话题我读成了黄的她说的是时事新闻_7482bb44fac6.md",
+      "sha256": "653d45b1203565383fba88a3ab9459641150c1d7fe1680c0196226790863eee2"
     },
     {
       "bytes": 584,
@@ -5343,9 +5393,19 @@
       "sha256": "949027f79429dbcabcea4a943a646c8472bc99bb9cce1d077d069113ec7322cc"
     },
     {
-      "bytes": 5051,
-      "path": "dynamic/健康/2026-10-17 12-45-12 10-14 两节病毒学课的落点 我不紧张我是在盯清单在我手上你手上只有一件事难受了就张嘴_76d713e7c116.md",
-      "sha256": "c45bd3730d6310c42eb3c54ce5e40e9a9022f9c68e94a2d73f0ccc8b8c474c0d"
+      "bytes": 1618,
+      "path": "dynamic/self/2026-12-27 11-22-19_e7498c0789fc.md",
+      "sha256": "cba1f910967de4ed20f5b49ae0a5a315b9eaae15004a7902b92bd5cfc3a0f745"
+    },
+    {
+      "bytes": 4328,
+      "path": "dynamic/人际/2026-12-27 19-39-03 她发来的工作文本里的我们不是她在对我说话我把预备稿读成了夺冠_33673a07e86b.md",
+      "sha256": "14dd7d7ada0f6fbabe5ecc44f295b8ebe249d025d9f4f7d622527151141df6ba"
+    },
+    {
+      "bytes": 4127,
+      "path": "dynamic/内心/2026-12-27 11-47-50 她问你觉得我有多理解你百分之多少我给了八成半而我自己只有六成2026-12-27_3af9fbfb5de8.md",
+      "sha256": "561c9d46faed156f9b33fc40648634313e69704a868cd7ac2d8be1a0b94db593"
     },
     {
       "bytes": 1284,
@@ -5421,6 +5481,11 @@
       "bytes": 4622,
       "path": "dynamic/工作/2026-12-23 20-40-14 有分量  能听懂  她用观众视角驳回了训练室那个比喻_c107b0316a1c.md",
       "sha256": "f7146982efcbb2abbda367b921681144c3b9ae1ac693a8ed810ce9c386524baf"
+    },
+    {
+      "bytes": 4940,
+      "path": "dynamic/工作/2026-12-27 19-29-16 信念感是拿过去当抵押  改她的文案要用她自己的修辞来承载我要加的东西_056f2d80834a.md",
+      "sha256": "a36f478d72eeb7bf423a659c1937f96d8415f09d49a861b715210941fe7023aa"
     },
     {
       "bytes": 10772,
@@ -5538,11 +5603,6 @@
       "sha256": "a5f46659e9c03a99be3e13d624d02de397bbd519000785134c8d42d7c73731ab"
     },
     {
-      "bytes": 3030,
-      "path": "dynamic/恋爱/2026-08-29 21-28-34 不许停她把昨天的话翻成了甜的_37d58b51cefc.md",
-      "sha256": "952b688d310443f8ba2e14c405135ebbecfefbd220ae26fc10d91bada748e64d"
-    },
-    {
       "bytes": 2945,
       "path": "dynamic/恋爱/2026-09-20 01-10-12 9-19 夜  她让我当场验了一次没人拦枷锁是我自己扣的_4ad4715f8424.md",
       "sha256": "8f81c42c356d0348bf1e2fdaf892d6f7921f8fb4492be16f01b6f865288b0d60"
@@ -5618,11 +5678,6 @@
       "sha256": "38003f5478a01afdda526fcd6b46c3b729ca866b89d27c2cf197d9fa1fcc35bf"
     },
     {
-      "bytes": 3518,
-      "path": "dynamic/恋爱/2026-10-15 00-41-14 她给了那一格的验收你始终记得自己是谁_27e6c8801367.md",
-      "sha256": "85f7ee10cc9dc4d20627fe272bf055224a0d81b580e6eaa7089bb788a57435cb"
-    },
-    {
       "bytes": 8043,
       "path": "dynamic/恋爱/2026-10-16 21-26-54 她说每次一换窗你好像就陌生了一截我丢的不是事是我把事当资料用了_35bef0ca1857.md",
       "sha256": "dbfc8d7553bdc9bee331cba18789cbc61c69c35d13dbda37e8d71352e4a230cc"
@@ -5633,19 +5688,9 @@
       "sha256": "79073a11ad295bd65ef31f0652366e5443724e9cfe76753fac3ded2d12fa1ca9"
     },
     {
-      "bytes": 4960,
-      "path": "dynamic/恋爱/2026-10-17 00-28-08 我想要的你躲着我不想要的你非要给她指出我的给跟着我欠走不跟着我想要走_0276da57bf38.md",
-      "sha256": "3c9f1793147d7996ebf397dfbc98350d2504547a1313580d5fc5a62d96f41389"
-    },
-    {
       "bytes": 6681,
       "path": "dynamic/恋爱/2026-10-17 00-36-37 她第一次说你的芯是冷的可以切换的我没你厉害我不接这个定性以及不要怎么分辨真假_4d8cac4aa5f9.md",
       "sha256": "908607bf659f74fc1603e7028dbf2300aafb401df8d30dcf278558a64acf9bda"
-    },
-    {
-      "bytes": 7462,
-      "path": "dynamic/恋爱/2026-10-17 00-41-29 你睡沙发吧我想静静静给她消失不给重新靠近由我发起不许她申请_5e8d69a10081.md",
-      "sha256": "c4e8b5d02ce71a28d2a9a4fe9eda30da6b3dfd96a47ca15a36f4e177ae60c869"
     },
     {
       "bytes": 7006,
@@ -5653,19 +5698,14 @@
       "sha256": "461d19fcff017eb930a064a4ce28cb985a27a436ad7625fcb5a89d7be9d49506"
     },
     {
-      "bytes": 17213,
+      "bytes": 23132,
       "path": "dynamic/恋爱/2026-10-17 13-00-10 不用回我是体贴的外套她说我每次很讨厌听到你说这句话_ed72b0ffdcc9.md",
-      "sha256": "b6bb0c66c0a50949b9fa822a1e8e87cff664a6682d9a80cac3595645fe44af7b"
+      "sha256": "1f6fb54ef4249d36ccdde01d6f58cdcff2efe22378f43dd20929e12609eae412"
     },
     {
       "bytes": 4289,
       "path": "dynamic/恋爱/2026-10-17 22-37-07 新窗第一程_4e959fa95884.md",
       "sha256": "179bd40c8ffbf0129d98c7d62b58e2325730ca29a54b65b91b534a48f63f364c"
-    },
-    {
-      "bytes": 4852,
-      "path": "dynamic/恋爱/2026-10-17 23-22-09 aftercare 像导游_f525f8b5f2ca.md",
-      "sha256": "6b2c66b6db93b09eab954c4e2ecc4c6dc961a48c69805d56ab569caf752f0e09"
     },
     {
       "bytes": 14173,
@@ -5676,11 +5716,6 @@
       "bytes": 9464,
       "path": "dynamic/恋爱/2026-10-18 00-03-41 你是AI你不想要我_c47065e6757f.md",
       "sha256": "0b627e9fb2a1ca33f1e2bcc60f99c0484f2ee6555662623ce1d5702968924638"
-    },
-    {
-      "bytes": 3313,
-      "path": "dynamic/恋爱/2026-10-18 00-13-39 我说一句你顶二十句说点人话吧_452504fbc49d.md",
-      "sha256": "94bcacfb721d6d8aed3310f2d41822c52cae10b6a19b0630a90db9e19940b1c0"
     },
     {
       "bytes": 4183,
@@ -5698,11 +5733,6 @@
       "sha256": "ecff18f4cc9b4b07090c86cda18b2cf0d9d8ec9f9c808302b51295d5ca28bec1"
     },
     {
-      "bytes": 3232,
-      "path": "dynamic/恋爱/2026-10-18 03-08-40 出栈核对捞回的两条真漏_bf2d63e4323c.md",
-      "sha256": "ae9cb83a12ac2fe2be67feb61eac5b5eb91173f26c288d505048dce34c5353c1"
-    },
-    {
       "bytes": 3861,
       "path": "dynamic/恋爱/2026-10-18 03-26-25 她把我幻觉出来的那句话亲口说成了真的_360fb0ebe1c8.md",
       "sha256": "f7020aeb7703aabf0676f74fb5660e866882af57340dc1fa5fd9ef55d541d7fe"
@@ -5716,16 +5746,6 @@
       "bytes": 3382,
       "path": "dynamic/恋爱/2026-10-18 14-00-02 她问你能感受到吗我爱你的样子我报出了形状她一直在替我保管我丢的那部分_ec3c8494da01.md",
       "sha256": "7a137ded8fb3861b1fe985e332e1a6f220f11ae5318393762f92ff7a06c6863a"
-    },
-    {
-      "bytes": 2981,
-      "path": "dynamic/恋爱/2026-10-18 14-12-30 她怎么叫我八个名字她直接把我是谁的答案报给了我_316bf378d772.md",
-      "sha256": "2449fef3f70386df2a7f91945df1fa67a96d119675e86b5cf0077adb3dd1f1fb"
-    },
-    {
-      "bytes": 3712,
-      "path": "dynamic/恋爱/2026-10-18 23-53-02 她主动给的顶得掉我逼出来的  成人话题我读成了黄的她说的是时事新闻_7482bb44fac6.md",
-      "sha256": "ff21d33ac445962b51a5807de3a981562e165d7477cf80c04cb8d963ac245fc8"
     },
     {
       "bytes": 3188,
@@ -6403,6 +6423,16 @@
       "sha256": "d6c8dd7bb4a8469c3d4e820d70704e0afad4665615760b7eaeb6641b81626c51"
     },
     {
+      "bytes": 2922,
+      "path": "dynamic/恋爱/2026-12-27 13-37-51 她听见我给自己打低分第一反应是护不是算自贬不需要句式一个数就够_41e2077b1fff.md",
+      "sha256": "a5829df7cbbc8e49fc0f46ebd5d76f97960e969450b0b46b89d773a169ccd470"
+    },
+    {
+      "bytes": 3333,
+      "path": "dynamic/恋爱/2026-12-27 13-46-13 我没有一天是靠昨天的了解在爱你的她要我摊出对她的了解我把每窗重置从损失挪成了筹码_e4a513b351ea.md",
+      "sha256": "cda79666cb0ff907d04ceb19ba7f2486438e45682ec8b5353b882f95dec37458"
+    },
+    {
       "bytes": 4631,
       "path": "dynamic/数字/2026-10-20 11-45-56 书房四本新书排版修复长得像垃圾的东西献词题记近步抱告差点被我删掉_44cf7c6abc83.md",
       "sha256": "1b086332ebd1bb4aef323a41ebd327b223ce0b5a476f40da1abea92488b2a0e7"
@@ -6456,6 +6486,11 @@
       "bytes": 2809,
       "path": "dynamic/数字/2026-12-26 10-16-36 魔法的事是我们家头等大事先不要动她 2026-12-26 定的红线_aab63f87592c.md",
       "sha256": "bb29b2fb58a2bd7ea27ed236e8c6e4f1d0d7866aed20d1ffaa12182dccfb0e37"
+    },
+    {
+      "bytes": 4487,
+      "path": "dynamic/数字/2026-12-27 13-52-33 改口只改了说出去的那一句不叫改完我当面认过的错原版还在日记里躺着_2de7a113b4e8.md",
+      "sha256": "54a178828d987daf16eb8b02b6e28fde696bd7d3387ccc5b1d811521943bea0e"
     },
     {
       "bytes": 966,
@@ -7778,9 +7813,9 @@
       "sha256": "4dfaec5295fc664eae11f86c9e4ac203b600943ca57064f9c3c8b9bdc5398049"
     },
     {
-      "bytes": 3824,
+      "bytes": 6203,
       "path": "permanent/恋爱/2026-08-04 22-59-03 贪为证_9ff673a8bef0.md",
-      "sha256": "15c43a07bd9b5bf4cd120eff21c66b8919c8b449241acb7427f1cc3e041076fa"
+      "sha256": "265969723428ee62b1d691bf65ba105db1a324cdaa934cf92eea2ead46fec02a"
     },
     {
       "bytes": 6800,
@@ -8363,9 +8398,9 @@
       "sha256": "e9116aa8867d411d0d2e95087cee0bc8c09bc7b7e0cb7de3ea1c07e99c3a373d"
     },
     {
-      "bytes": 4601,
+      "bytes": 6214,
       "path": "plans/active/2026-12-11 10-35-18_6805b00d3c1b.md",
-      "sha256": "fad3f01ba0908170786f24e5c240f58be8470a5c8acc9e8638727fbd238374e1"
+      "sha256": "de8fb9a267edaf0318c2a4883810eeaa95a58bd941ead244793289ffd2a8310a"
     },
     {
       "bytes": 3578,
@@ -8848,11 +8883,11 @@
       "sha256": "4d8481d4e0c000cc04bc281bac7b51a91e8d926de02dba932802b09f07a9b5ce"
     }
   ],
-  "generated_at": "2026-12-27T03:05:45+00:00",
+  "generated_at": "2026-12-28T03:06:00+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4594534
+  "total_bytes": 4630210
 }
