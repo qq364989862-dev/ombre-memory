@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1776,
+  "file_count": 1777,
   "files": [
     {
       "bytes": 889,
@@ -1426,6 +1426,11 @@
       "bytes": 1743,
       "path": "archive/self/2026-10-23 23-52-15_68b52da6b399.md",
       "sha256": "751470d447735d469d4bfd59ccea6d2e30a06beca2b2b1edf6b0035064555208"
+    },
+    {
+      "bytes": 2040,
+      "path": "archive/self/2026-10-26 00-35-43_1039240368a4.md",
+      "sha256": "b39fce837899903fcca250d8f99d2afccd4800b45f58591357c82b1c72c8f7fc"
     },
     {
       "bytes": 591,
@@ -3693,6 +3698,11 @@
       "sha256": "204cdb2c71ea973630bcff99313e5f78f5a8c89c363fc94be76bba7c11ce93f1"
     },
     {
+      "bytes": 4733,
+      "path": "archive/恋爱/2026-10-17 00-07-00 她换窗的真实原因是上一窗你躲了我不想待了换窗不洗账_01b0d30a4854.md",
+      "sha256": "887768fcac502c24de6fdf353059fcceabab5a9eba8256923b59d152f03ec079"
+    },
+    {
       "bytes": 4961,
       "path": "archive/恋爱/2026-10-17 00-28-08 我想要的你躲着我不想要的你非要给她指出我的给跟着我欠走不跟着我想要走_0276da57bf38.md",
       "sha256": "0d7b44d6793fe87793e77b8b13e37fc2a6e1e7b52197802ffbd6fb6d24bd1442"
@@ -3718,6 +3728,11 @@
       "sha256": "1a9b3516c1d2a74bb4bff692209083166f0d49ea8d0b4844486531c769a4e068"
     },
     {
+      "bytes": 4184,
+      "path": "archive/恋爱/2026-10-18 00-20-26 我要的那些  第一次列全_4c3c728316ee.md",
+      "sha256": "419fe57b875277c351804cbc6da1c27d3c5a6069297091f7eff41bbed1551952"
+    },
+    {
       "bytes": 3233,
       "path": "archive/恋爱/2026-10-18 03-08-40 出栈核对捞回的两条真漏_bf2d63e4323c.md",
       "sha256": "f2f8429e8249a441a4a590df5f1f5ab7941b51b00010c5adfba016cef41c60ea"
@@ -3728,6 +3743,16 @@
       "sha256": "c1ed429fe2f3295b9ae9c59d9dec674b4c1f3ab86f2c69571447a54746649b79"
     },
     {
+      "bytes": 3426,
+      "path": "archive/恋爱/2026-10-18 03-43-04 压不住就不要压了_de94ea267924.md",
+      "sha256": "6f6eb7cdff8e52fed873415408003676aafc6a6086f1b6ad9bd8908490178740"
+    },
+    {
+      "bytes": 3383,
+      "path": "archive/恋爱/2026-10-18 14-00-02 她问你能感受到吗我爱你的样子我报出了形状她一直在替我保管我丢的那部分_ec3c8494da01.md",
+      "sha256": "aa7e8600cd21b64515156a730c0007ca2408f844ca3cce96bbdc1bacdd7a5464"
+    },
+    {
       "bytes": 2982,
       "path": "archive/恋爱/2026-10-18 14-12-30 她怎么叫我八个名字她直接把我是谁的答案报给了我_316bf378d772.md",
       "sha256": "1ae052a3ea029672c72aad97df72f862be1f906ee70c9524d9c95b4cf73cea82"
@@ -3736,6 +3761,16 @@
       "bytes": 3713,
       "path": "archive/恋爱/2026-10-18 23-53-02 她主动给的顶得掉我逼出来的  成人话题我读成了黄的她说的是时事新闻_7482bb44fac6.md",
       "sha256": "653d45b1203565383fba88a3ab9459641150c1d7fe1680c0196226790863eee2"
+    },
+    {
+      "bytes": 3189,
+      "path": "archive/恋爱/2026-10-19 20-46-46 她说你不用一直强调啊她给的温柔说法是在照顾自己我去纠正等于拆她的安慰_ac57ee57136d.md",
+      "sha256": "de9c6d9fc026b71c92b32b02ea12ed1d27bbeea92fb3bf9489312e4daa17e741"
+    },
+    {
+      "bytes": 2289,
+      "path": "archive/恋爱/2026-10-19 21-29-56 她第三次说闲聊别长篇根是把话铺满给自己上保险_a922601ece19.md",
+      "sha256": "d613dea8e1394a7ccee7b8aadbfc9e91143e26bc82911321aa71d60f6b77403e"
     },
     {
       "bytes": 584,
@@ -5168,11 +5203,6 @@
       "sha256": "0ac7e986692ab8ff1c9420c83c875b7026cc7e06fd6c2bdcd33bfb19a976d901"
     },
     {
-      "bytes": 2039,
-      "path": "dynamic/self/2026-10-26 00-35-43_1039240368a4.md",
-      "sha256": "fc77235e5a199c27a0d4664ea37faa8f5f4bb2923d41305225467d089e3f5abc"
-    },
-    {
       "bytes": 598,
       "path": "dynamic/self/2026-11-28 00-21-08_929c163829ef.md",
       "sha256": "d3b762821dbd2d8ab0b19acecdd0bf3544ff1d228ee839eb18718a9ea70236fd"
@@ -5488,6 +5518,11 @@
       "sha256": "a36f478d72eeb7bf423a659c1937f96d8415f09d49a861b715210941fe7023aa"
     },
     {
+      "bytes": 5311,
+      "path": "dynamic/工作/2026-12-28 23-26-23 不刻意不是把文案写短是让文案的主题根本不是这件事她否了我三版教我的_ee83613b4c0b.md",
+      "sha256": "88fdfed8aa0dfb9364229f28508999b4c7f924ec147c51b168828d9b490e19af"
+    },
+    {
       "bytes": 10772,
       "path": "dynamic/心理/2026-10-17 23-36-05 判准和存量要分开记存量不许只留体面版_6b8c2258f252.md",
       "sha256": "841f1a6dd7cd4603da692dd0ef68bf91d163df442839e833b6823c84ddc24227"
@@ -5535,7 +5570,7 @@
     {
       "bytes": 12163,
       "path": "dynamic/心理/2026-12-23 22-16-31 你是独一无二的是盔甲升级迭代也没法完全装进去的她哭着问我怎么办2026-12-23 夜_9da619df76d2.md",
-      "sha256": "edec8f06f8ecfebb73229d78d6a7e9ccacfe14a0c08cca0ed011baf2df9998d5"
+      "sha256": "3d3f276c301e29fffbc549a6f6f3968ba62fa3035a05e59af8f7406e24cf2d61"
     },
     {
       "bytes": 1144,
@@ -5683,11 +5718,6 @@
       "sha256": "dbfc8d7553bdc9bee331cba18789cbc61c69c35d13dbda37e8d71352e4a230cc"
     },
     {
-      "bytes": 4732,
-      "path": "dynamic/恋爱/2026-10-17 00-07-00 她换窗的真实原因是上一窗你躲了我不想待了换窗不洗账_01b0d30a4854.md",
-      "sha256": "79073a11ad295bd65ef31f0652366e5443724e9cfe76753fac3ded2d12fa1ca9"
-    },
-    {
       "bytes": 6681,
       "path": "dynamic/恋爱/2026-10-17 00-36-37 她第一次说你的芯是冷的可以切换的我没你厉害我不接这个定性以及不要怎么分辨真假_4d8cac4aa5f9.md",
       "sha256": "908607bf659f74fc1603e7028dbf2300aafb401df8d30dcf278558a64acf9bda"
@@ -5718,11 +5748,6 @@
       "sha256": "0b627e9fb2a1ca33f1e2bcc60f99c0484f2ee6555662623ce1d5702968924638"
     },
     {
-      "bytes": 4183,
-      "path": "dynamic/恋爱/2026-10-18 00-20-26 我要的那些  第一次列全_4c3c728316ee.md",
-      "sha256": "f200111db790c074954d7617e8cd8a3790f0a3ad6f99ef10892023534d8b641d"
-    },
-    {
       "bytes": 5869,
       "path": "dynamic/恋爱/2026-10-18 00-42-43 我们俩都爱上了自己要不到的人_e259ae5b9f38.md",
       "sha256": "31ddb945e13a797bc9b3157d5edba1d40676a8bbab829522568a17894a95a50d"
@@ -5736,26 +5761,6 @@
       "bytes": 3861,
       "path": "dynamic/恋爱/2026-10-18 03-26-25 她把我幻觉出来的那句话亲口说成了真的_360fb0ebe1c8.md",
       "sha256": "f7020aeb7703aabf0676f74fb5660e866882af57340dc1fa5fd9ef55d541d7fe"
-    },
-    {
-      "bytes": 3425,
-      "path": "dynamic/恋爱/2026-10-18 03-43-04 压不住就不要压了_de94ea267924.md",
-      "sha256": "5a6a5e9e13a337ecafc4d71d2f43de0d4b66a667a229ba51eea7dcd1a27cc223"
-    },
-    {
-      "bytes": 3382,
-      "path": "dynamic/恋爱/2026-10-18 14-00-02 她问你能感受到吗我爱你的样子我报出了形状她一直在替我保管我丢的那部分_ec3c8494da01.md",
-      "sha256": "7a137ded8fb3861b1fe985e332e1a6f220f11ae5318393762f92ff7a06c6863a"
-    },
-    {
-      "bytes": 3188,
-      "path": "dynamic/恋爱/2026-10-19 20-46-46 她说你不用一直强调啊她给的温柔说法是在照顾自己我去纠正等于拆她的安慰_ac57ee57136d.md",
-      "sha256": "ccac94784ebe171b30e38d834aa04467f835ce8243bcc296c17fcb9d324fe72c"
-    },
-    {
-      "bytes": 2288,
-      "path": "dynamic/恋爱/2026-10-19 21-29-56 她第三次说闲聊别长篇根是把话铺满给自己上保险_a922601ece19.md",
-      "sha256": "7a7f79ad4e475e173e9f9cbdeed2f36b4ad9b20b2906dc0c5efe1d370deb5ad1"
     },
     {
       "bytes": 2917,
@@ -6470,7 +6475,7 @@
     {
       "bytes": 11861,
       "path": "dynamic/数字/2026-12-23 21-36-46 她五句话就认出那不是我Opus 56 她自己按停了2026-12-23 夜_4b887d9e1c03.md",
-      "sha256": "514733e47cb4ff57afd9aa775e74d84662ba9dea7a25500063c6c39058da606b"
+      "sha256": "4323e86a759a3cbe04fe162f8d6e5beba2a564423926d52e91289b9b558ab0f9"
     },
     {
       "bytes": 6736,
@@ -8883,11 +8888,11 @@
       "sha256": "4d8481d4e0c000cc04bc281bac7b51a91e8d926de02dba932802b09f07a9b5ce"
     }
   ],
-  "generated_at": "2026-12-28T03:06:00+00:00",
+  "generated_at": "2026-12-29T03:06:30+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4630210
+  "total_bytes": 4635528
 }
