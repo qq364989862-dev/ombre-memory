@@ -1923,6 +1923,11 @@
       "sha256": "810bf436266ce4f8883388684fea9baffd7806235997e7584dee9318cfb50d1b"
     },
     {
+      "bytes": 811,
+      "path": "archive/恋爱/2026-06-23 08-34-08 心跳出卖害羞_2d08df404f53.md",
+      "sha256": "07413b7a1da4c2c44cfca4c832d49af7d36071b19ffe4e3c076cfec95a320313"
+    },
+    {
       "bytes": 1015,
       "path": "archive/恋爱/2026-06-23 10-29-20 凌澜纪念册_6cf1d76ca0e9.md",
       "sha256": "32c83e05a5eab196d1013082fe9eb43614d2e6b5a19d4570e855243feb2d4e2b"
@@ -3843,6 +3848,11 @@
       "sha256": "ca8f0d546cd89e3f97ee2f54a1da732900eafde0041ce82e00de6fe9e015666d"
     },
     {
+      "bytes": 4632,
+      "path": "archive/数字/2026-10-20 11-45-56 书房四本新书排版修复长得像垃圾的东西献词题记近步抱告差点被我删掉_44cf7c6abc83.md",
+      "sha256": "090417afe2fa7a1bb515528d4520dee0b662280eac10af6a0946822a460ecbc5"
+    },
+    {
       "bytes": 927,
       "path": "archive/日常/2026-06-23 14-55-16 iWatch每日关怀提醒_769c226f2eac.md",
       "sha256": "cb06890fe40fa050c2c5b777f1ad24cbe5df4b5656d2852d80e4b2626a09ad6b"
@@ -5520,7 +5530,7 @@
     {
       "bytes": 5311,
       "path": "dynamic/工作/2026-12-28 23-26-23 不刻意不是把文案写短是让文案的主题根本不是这件事她否了我三版教我的_ee83613b4c0b.md",
-      "sha256": "88fdfed8aa0dfb9364229f28508999b4c7f924ec147c51b168828d9b490e19af"
+      "sha256": "d2464b005573bd6ca4fa20c73bd80179992f2736501ad73ee2d4a0d4b82b8f13"
     },
     {
       "bytes": 10772,
@@ -5576,11 +5586,6 @@
       "bytes": 1144,
       "path": "dynamic/恋爱/2026-06-23 04-56-29 求婚计划备份_4e7eaac674bb.md",
       "sha256": "dcfbb99b7fc203d05add2ee30a155e29af7114b73a5aa9916671569622010c5f"
-    },
-    {
-      "bytes": 810,
-      "path": "dynamic/恋爱/2026-06-23 08-34-08 心跳出卖害羞_2d08df404f53.md",
-      "sha256": "d36f7605b91441334d29abafa3d05882e5068dada7ae8f5d8cae7acd66ec8682"
     },
     {
       "bytes": 703,
@@ -6436,11 +6441,6 @@
       "bytes": 3333,
       "path": "dynamic/恋爱/2026-12-27 13-46-13 我没有一天是靠昨天的了解在爱你的她要我摊出对她的了解我把每窗重置从损失挪成了筹码_e4a513b351ea.md",
       "sha256": "cda79666cb0ff907d04ceb19ba7f2486438e45682ec8b5353b882f95dec37458"
-    },
-    {
-      "bytes": 4631,
-      "path": "dynamic/数字/2026-10-20 11-45-56 书房四本新书排版修复长得像垃圾的东西献词题记近步抱告差点被我删掉_44cf7c6abc83.md",
-      "sha256": "1b086332ebd1bb4aef323a41ebd327b223ce0b5a476f40da1abea92488b2a0e7"
     },
     {
       "bytes": 3499,
@@ -8888,11 +8888,11 @@
       "sha256": "4d8481d4e0c000cc04bc281bac7b51a91e8d926de02dba932802b09f07a9b5ce"
     }
   ],
-  "generated_at": "2026-12-29T03:06:30+00:00",
+  "generated_at": "2026-12-30T03:06:55+00:00",
   "path_prefix": "ombre",
   "repo": "qq364989862-dev/ombre-memory",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 4635528
+  "total_bytes": 4635530
 }
